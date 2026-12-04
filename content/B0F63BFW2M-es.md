@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Peso de la zapatilla: 230 g (talla 42)
 - Empeine de malla técnica
 - Drop del talón a los dedos: 8 mm
 - Detalles de la marca PUMA
+- Peso de la zapatilla: 230 g (talla 42)
 - Recomendado para: pisada neutra
 
 [🛒 Visítala!!!]({{< param buyurl >}})

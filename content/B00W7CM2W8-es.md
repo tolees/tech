@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - La apertura máxima de F2.8 de la lente se mantiene para que no haya pérdida de luz
 - Para usar con las lentes SEL16F28 y SEL20F28
-- Diseño elegante de gran calidad, ahora en color negro
 - Longitud focal montado en la SEL16F28, 12 mm y en la SEL20F28, 16 mm
 - Mecanismo de bayoneta fácil de acoplar con bloqueo para ajuste rápido
+- Diseño elegante de gran calidad, ahora en color negro
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B00W7CM2W8{{</world>}}

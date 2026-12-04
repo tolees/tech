@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Memoria RAM de 4GB en placa LPDDR5
-- Tarjeta gráfica integrada Intel UHD Graphics
-- Sistema Operativo: ChromeOS
 - Procesador Intel N N50 (2C/DualCore 3.4GHz, 6MB)
-- Almacenamiento de 128GB eMMC
+- Sistema Operativo: ChromeOS
+- Tarjeta gráfica integrada Intel UHD Graphics
 - Pantalla de 15.6" Full HD 1920 x 1080 pixeles 300 nits
+- Memoria RAM de 4GB en placa LPDDR5
+- Almacenamiento de 128GB eMMC
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FWCLTWP2{{</world>}}

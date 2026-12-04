@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Tarjeta gráfica NVIDIA GeForce RTX 5060 8GB GDDR7
+- Sin Sistema Operativo
+- Procesador Intel Core 7 240H (10C/DecaCore 5.2GHz, 24MB)
 - Pantalla de 16" WUXGA 1920 x 1200 pixeles, 144Hz, 300 nits
 - Almacenamiento de 1TB SSD M.2 NVMe PCIe
-- Procesador Intel Core 7 240H (10C/DecaCore 5.2GHz, 24MB)
-- Sin Sistema Operativo
-- Tarjeta gráfica NVIDIA GeForce RTX 5060 8GB GDDR7
 - Memoria RAM de 16GB SO-DIMM DDR5
 
 [🛒 Comprar!!!]({{< param buyurl >}})

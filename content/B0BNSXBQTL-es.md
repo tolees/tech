@@ -29,10 +29,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Interruptores intercambiables: botones laterales reemplazables para una comodidad personalizada.
-- Sensor óptico: sensor óptico de 36.000 ppp para apuntar y rastrear con precisión.
 - Diseño ambidiestro: forma ergonómica que se adapta cómodamente a cualquier mano.
-- Conectividad de tres modos: conecta a través de USB, Bluetooth o RF para un uso flexible.
 - ROG SpeedNova: exclusivo software ASUS para una respuesta y personalización ultrarrápidas.
+- Conectividad de tres modos: conecta a través de USB, Bluetooth o RF para un uso flexible.
+- Sensor óptico: sensor óptico de 36.000 ppp para apuntar y rastrear con precisión.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0BNSXBQTL{{</world>}}

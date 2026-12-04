@@ -28,14 +28,14 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Regulable: tres niveles de configuración de la potencia de aspiración
-- Independencia: Aspiración sin enchufes con 2 baterías de 18 V (4,0/5,2/8,0 Ah)
-- Aplicaciones a batería y libres de polvo: un ejemplo perfecto con las herramientas a batería de Festool para trabajos de serrado, lijado y taladrado móviles
-- Móvil: Fácil de transportar gracias a su diseño compacto y su bajo peso
-- Limpieza manual: Para restablecer la potencia de aspiración y el llenado máximo de la bolsa filtrante
 - Potente: con su turbina de 36 V, su potencia es comparable a la de un aspirador con cable
+- Aplicaciones a batería y libres de polvo: un ejemplo perfecto con las herramientas a batería de Festool para trabajos de serrado, lijado y taladrado móviles
+- Independencia: Aspiración sin enchufes con 2 baterías de 18 V (4,0/5,2/8,0 Ah)
+- Limpieza manual: Para restablecer la potencia de aspiración y el llenado máximo de la bolsa filtrante
+- Móvil: Fácil de transportar gracias a su diseño compacto y su bajo peso
 - Práctico: encendido automático del aspirador mediante la batería Bluetooth o el mando a distancia
 - Para trabajar de forma más saludable: con polvo de clase L
+- Regulable: tres niveles de configuración de la potencia de aspiración
 - Sin interrupciones: Con sus cuatro baterías y cargadores rápidos TCL 6 DUO, se puede trabajar de forma continua en la mayoría de las aplicaciones con batería
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

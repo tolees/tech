@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Trust Ymo II Pack Teclado y Ratón Inalámbrico QWERTY Español Negro | Botones Silenciosos Teclas de Perfil Bajo Resistente a los Vertidos Un Receptor USB Windows Mac PC Ordenador Portátil'
-date: 2026-12-02 16:02:00
+date: 2026-12-03 19:24:20
 image: 'https://m.media-amazon.com/images/I/619uPNN9XSL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CPJRRCPS/?tag=tolees-21'
 descuento: '31.61'
-average: '18.686000000000025'
+average: '18.540909090909114'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

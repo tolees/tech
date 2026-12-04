@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CONTROL Resonant - PS5 Exclusiva Amazon'
-date: 2026-11-20 18:26:05
+date: 2026-12-03 16:17:10
 image: 'https://m.media-amazon.com/images/I/41buxzv0fCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H3W5V1TN/?tag=tolees-21'
 descuento: '19.00'
-average: '57.474285714285713'
+average: '56.363749999999996'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

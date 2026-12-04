@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Panasonic LUMIX DC-TZ300E 20 1MP Cámara Zoom de Viaje Objetivo Leica 15x Sensor BSI 1 0 Tipo Vídeo y Foto 4K Estabilización 5 Ejes USB Type-C Wi-Fi Negro'
-date: 2026-12-01 08:42:50
+date: 2026-12-03 12:02:56
 image: 'https://m.media-amazon.com/images/I/31R9cFmV3PL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTRXBMXN/?tag=tolees-21'
 descuento: '30.28'
-average: '695.875'
+average: '696.0'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

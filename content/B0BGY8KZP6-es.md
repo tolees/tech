@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Color: multicolor
 - Mando Gaming de la marca Nacon
 - Medidas: 23,36 x 16,17 x 13,11 centímetros
-- Color: multicolor
 - ¡Para los apasionados de la informática y la electrónica que les gusta estar a la última en tecnología!
 - Referencia del fabricante: S7820472
 

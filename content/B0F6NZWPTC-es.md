@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'HyperX Cloud III S - Auriculares Gaming inalámbricos Bluetooth 2.4Ghz PC PS5 Xbox Drivers 53 mm DTS micrófono 10mm batería hasta 200h Negro'
-date: 2026-11-29 13:10:28
+title: 'HyperX Cloud III S Auriculares Gaming inalámbricos Para PC PS5 Xbox | Bluetooth 2.4Ghz PC PS5 Xbox Drivers 53 mm DTS micrófono 10mm batería hasta 200h Color Negro'
+date: 2026-12-03 09:03:08
 image: 'https://m.media-amazon.com/images/I/31fTrHKg6HL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0F6NZWPTC-es HyperX Cloud III S - Auriculares Gaming inalámbricos...'
+slug: 'B0F6NZWPTC-es HyperX Cloud III S Auriculares Gaming inalámbricos Para PC...'
 sku: 'B0F6NZWPTC-es'
 tags: [ 'auriculares','bluetooth','ps5','xbox','🇪🇸', ]
-actualPrice: 89.99 EUR
+actualPrice: 99.99 EUR
 currency: EUR
-price: 89.99
+price: 99.99
 comparePrice: 149.99 EUR
-prodname: 'HyperX Cloud III S - Auriculares Gaming inalámbricos Bluetooth 2.4Ghz PC PS5 Xbox Drivers 53 mm DTS micrófono 10mm batería hasta 200h Negro'
+prodname: 'HyperX Cloud III S Auriculares Gaming inalámbricos Para PC PS5 Xbox | Bluetooth 2.4Ghz PC PS5 Xbox Drivers 53 mm DTS micrófono 10mm batería hasta 200h Color Negro'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F6NZWPTC/?tag=tolees-21'
-descuento: '40.00'
-average: '103.25250000000125'
+descuento: '33.34'
+average: '103.09714285714405'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Configuración sencilla plug and play sin necesidad de instalar software ni ajustes adicionales
 - Diseño energéticamente eficiente conforme a IEEE802.3az
 - Admite montaje de sobremesa o en pared
+- Configuración sencilla plug and play sin necesidad de instalar software ni ajustes adicionales
 - 16 puertos Ethernet Gigabit
 - Funcionamiento silencioso
 

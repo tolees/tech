@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'GXTrust Azor Teclado Gaming y Ratón con Cable QWERTY Español Negro | Iluminación LED 800-3000 dpi Anti-Ghosting Pack Gamer para Juegos Windows Mac PC Ordenador Portátil'
-date: 2026-12-02 15:19:46
+date: 2026-12-03 21:50:56
 image: 'https://m.media-amazon.com/images/I/61WyvE239yL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G2LXKYNN/?tag=tolees-21'
 descuento: '24.01'
-average: '19.239999999999974'
+average: '19.18999999999998'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

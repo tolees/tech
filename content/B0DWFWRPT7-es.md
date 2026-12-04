@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Outer Wilds: Archaeologist Edition - PS5'
-date: 2026-11-23 08:29:00
+date: 2026-12-03 16:01:36
 image: 'https://m.media-amazon.com/images/I/41bQGuC9byL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DWFWRPT7/?tag=tolees-21'
 descuento: '16.67'
-average: '31.680666666666639'
+average: '31.262499999999971'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

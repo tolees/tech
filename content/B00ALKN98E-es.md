@@ -30,8 +30,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - isMemorabilia : false
 - Brand : Asus
-- productGroup : Personal Computer
 - packageQuantity : 1
+- productGroup : Personal Computer
 - isAutographed : false
 
 [🛒 Aquí!!!]({{< param buyurl >}})

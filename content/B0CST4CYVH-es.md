@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'LISEN Soporte Tablet para iPad Mesa Metal Atril Tab Stand Accesorios Escritorio para Ebook Kindle/Tablet Samsung Xiaomi Pad Lenovo/iPad Air Pro 2024 iPad 11th 10th 2025 Monitor Portatil 4 7-12 9"'
-date: 2026-10-26 12:00:30
+date: 2026-12-03 10:26:44
 image: 'https://m.media-amazon.com/images/I/51JP-Vl8c4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CST4CYVH-es LISEN Soporte Tablet para iPad Mesa Metal Atril Tab Stand...'
 sku: 'B0CST4CYVH-es'
 tags: [ 'samsung','tablet','xiaomi','🇪🇸', ]
-actualPrice: 17.09 EUR
+actualPrice: 13.9 EUR
 currency: EUR
-price: 17.09
+price: 13.9
 comparePrice: 25.99 EUR
 prodname: 'LISEN Soporte Tablet para iPad Mesa Metal Atril Tab Stand Accesorios Escritorio para Ebook Kindle/Tablet Samsung Xiaomi Pad Lenovo/iPad Air Pro 2024 iPad 11th 10th 2025 Monitor Portatil 4 7-12 9"'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CST4CYVH/?tag=tolees-21'
-descuento: '34.24'
-average: '17.3038461538461'
+descuento: '46.52'
+average: '17.060714285714234'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

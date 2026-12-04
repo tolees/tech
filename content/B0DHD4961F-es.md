@@ -29,10 +29,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Technology IPS
-- 27"
-- Monitor desktop
 - 100Hz
+- 27"
 - QHD LED
+- Monitor desktop
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DHD4961F{{</world>}}

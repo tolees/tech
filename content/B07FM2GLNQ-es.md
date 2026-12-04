@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Trust Verto Ratón Vertical Ergonómico Inalámbrico 2.4GHz Negro | 800/1200/1600 dpi Microrreceptor USB Iluminado para PC Ordenador Laptop Desktop Mac Pilas Incluidas'
-date: 2026-12-01 20:33:35
+date: 2026-12-04 11:47:14
 image: 'https://m.media-amazon.com/images/I/31rgeFJsgyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07FM2GLNQ/?tag=tolees-21'
 descuento: '24.81'
-average: '20.35761904761916'
+average: '20.328317757009458'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

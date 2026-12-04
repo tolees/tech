@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Unravel a mystery stretching back hundreds of years
-- A coming-of-age story about overcoming hardships and finding yourself
 - Beautiful character art and music
 - Includes DLC & behind-the-scenes commentary from the creative team
+- A coming-of-age story about overcoming hardships and finding yourself
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0D5MBJWV6{{</world>}}

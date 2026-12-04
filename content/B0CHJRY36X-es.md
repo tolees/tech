@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Gigabit Ethernet, WiFi 2,4/5GHz, USB y NFC
-- Velocidad de impresión 30 páginas por minuto
-- Pantalla táctil a color de 8,8 cm
 - Digitaliza hasta 56 páginas por minuto (a doble cara)
+- Gigabit Ethernet, WiFi 2,4/5GHz, USB y NFC
+- Pantalla táctil a color de 8,8 cm
+- Velocidad de impresión 30 páginas por minuto
 - Bandeja de entrada de 250 hojas, multipropósito de 30 hojas y ADF de 50 hojas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

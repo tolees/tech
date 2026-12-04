@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funda Amazon Kindle fina y ligera plegable protege tu Kindle | Tela'
-date: 2026-12-01 23:50:46
+date: 2026-12-03 09:51:30
 image: 'https://m.media-amazon.com/images/I/41tZlrvAJ+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX4XSY3X/?tag=tolees-21'
 descuento: '19.45'
-average: '30.289999999999864'
+average: '30.208749999999871'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Trust Taro Pack Teclado y Ratón Inalámbrico QWERTY Español Negro | Teclas de Perfil Bajo Un Receptor USB Ambidiestro Resistente a los Vertidos Windows Mac PC'
-date: 2026-12-01 17:06:35
+date: 2026-12-03 10:41:55
 image: 'https://m.media-amazon.com/images/I/61Qdse4n97L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GL967NR8/?tag=tolees-21'
 descuento: '25.01'
-average: '15.790000000000001'
+average: '15.656666666666668'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

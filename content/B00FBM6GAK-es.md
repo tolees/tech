@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Al tratarse de un producto importado de Reino Unido, este producto puede no incluir idioma castellano.
-- Light weight and easy to install. Perfect fit your PSP GO
 - High quality crystal hard case for PSP GO
 - Anti-scratch, dustproof and waterproof
+- Light weight and easy to install. Perfect fit your PSP GO
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B00FBM6GAK{{</world>}}

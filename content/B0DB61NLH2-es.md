@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Vieta Pro Altavoz Portátil Bluetooth 5.3 Vintage con 10H de Batería TWS IPX7 USB y True Wireless. Altavoces Negros Inalámbrico Retro | Orpheo'
-date: 2026-12-02 10:14:52
+date: 2026-12-03 15:13:09
 image: 'https://m.media-amazon.com/images/I/41Gl4jUhO8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

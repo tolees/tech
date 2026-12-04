@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Epson CO-FH02 | Proyector Smart TV Full HD 1080p | Android TV | 3LCD | 3000 lúmenes | Pantallas de hasta 391″ | Fácil configuración | Corrección Keystone | HDMI | Uso doméstico y en Oficina | Blanco'
-date: 2026-12-01 12:41:44
+date: 2026-12-03 13:05:01
 image: 'https://m.media-amazon.com/images/I/21LR7QADRhL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0B985SFVD/?tag=tolees-21'
 descuento: '31.47'
-average: '512.62125000000015'
+average: '512.89700000000016'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

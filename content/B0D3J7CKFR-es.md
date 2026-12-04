@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Apple Pencil Pro'
-date: 2026-11-27 10:58:14
+date: 2026-12-03 14:17:37
 image: 'https://m.media-amazon.com/images/I/11tFwSm-qdL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0D3J7CKFR/?tag=tolees-21'
 descuento: '26.85'
-average: '113.8172727272721'
+average: '113.41583333333276'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

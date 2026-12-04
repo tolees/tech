@@ -28,16 +28,16 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Garantía limitada de dos años. Visita PowerA.com/Support
-- Diseño intuitivo de los botones de Nintendo
 - Anillos antifricción integrados para un control suave del mando del pulgar
 - Batería recargable de iones de litio: hasta 30 horas por carga*
 - Incluye cable de alimentación USB-C de 10 pies (3 m)
-- Mando inalámbrico para videojuegos con licencia oficial para Nintendo Switch y Nintendo Switch Lite + Nintendo Switch (OLED model)
-- Dos botones asignables de juego avanzado
-- Ergonomía superior para jugar cómodamente durante horas
 - Mando inalámbrico con tecnología Bluetooth 5.0
+- Mando inalámbrico para videojuegos con licencia oficial para Nintendo Switch y Nintendo Switch Lite + Nintendo Switch (OLED model)
+- Garantía limitada de dos años. Visita PowerA.com/Support
+- Dos botones asignables de juego avanzado
 - Indicador led de aviso de batería baja
+- Diseño intuitivo de los botones de Nintendo
+- Ergonomía superior para jugar cómodamente durante horas
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DB65K1QK{{</world>}}

@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Ordenador portátil
 - Tecnología de chip marca Intel
+- Ordenador portátil
 - Diseño compacto y moderno
 
 [🛒 Visítala!!!]({{< param buyurl >}})

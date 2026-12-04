@@ -28,9 +28,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Desafío intelectual.
 - Mecánicas variadas.
 - Historia de intriga.
+- Desafío intelectual.
 - Exploración de puzzles.
 - Dificultad progresiva.
 

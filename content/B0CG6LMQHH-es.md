@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Garmin Vívoactive 5 Smartwatch con GPS Pantalla AMOLED Funciones esenciales de salud y forma física y hasta 11 días de autonomía Lila'
-date: 2026-11-22 13:59:04
+date: 2026-12-03 22:25:54
 image: 'https://m.media-amazon.com/images/I/31L8TqC61nL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0CG6LMQHH-es Garmin Vívoactive 5 Smartwatch con GPS Pantalla AMOLED...'
 sku: 'B0CG6LMQHH-es'
 tags: [ 'garmin','gps','smartwatch','🇪🇸', ]
-actualPrice: 171.0 EUR
+actualPrice: 164.99 EUR
 currency: EUR
-price: 171.0
+price: 164.99
 comparePrice: 239.99 EUR
 prodname: 'Garmin Vívoactive 5 Smartwatch con GPS Pantalla AMOLED Funciones esenciales de salud y forma física y hasta 11 días de autonomía Lila'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CG6LMQHH/?tag=tolees-21'
-descuento: '28.75'
-average: '188.37285714285736'
+descuento: '31.25'
+average: '186.81400000000022'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

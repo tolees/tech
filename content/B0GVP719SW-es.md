@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Mortal Shell II - PS5'
-date: 2026-11-19 12:29:59
+date: 2026-12-03 12:04:48
 image: 'https://m.media-amazon.com/images/I/41HDb1SpovL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GVP719SW-es Mortal Shell II - PS5'
 sku: 'B0GVP719SW-es'
 tags: [ 'ps5','🇪🇸', ]
-actualPrice: 32.98 EUR
+actualPrice: 34.9 EUR
 currency: EUR
-price: 32.98
+price: 34.9
 comparePrice: 49.99 EUR
 prodname: 'Mortal Shell II - PS5'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GVP719SW/?tag=tolees-21'
-descuento: '34.03'
-average: '42.986'
+descuento: '30.19'
+average: '41.638333333333335'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
