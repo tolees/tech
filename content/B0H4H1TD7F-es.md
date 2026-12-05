@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REDMI Note 17 Pro 5G Smartphone 8+512GB Azul Celeste batería de 8340mAh | Cámara OIS de 50 MP carga de 67 W Snapdragon® 6s Gen 4 pantalla flagship de 3500 nits HyperAI'
-date: 2026-11-27 17:04:59
+date: 2026-12-04 21:19:25
 image: 'https://m.media-amazon.com/images/I/41HrhzQXt3L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H4H1TD7F-es REDMI Note 17 Pro 5G Smartphone 8+512GB Azul Celeste...'
 sku: 'B0H4H1TD7F-es'
 tags: [ 'smartphone','🇪🇸', ]
-actualPrice: 349.9 EUR
+actualPrice: 369.99 EUR
 currency: EUR
-price: 349.9
+price: 369.99
 comparePrice: 549.9 EUR
 prodname: 'REDMI Note 17 Pro 5G Smartphone 8+512GB Azul Celeste batería de 8340mAh | Cámara OIS de 50 MP carga de 67 W Snapdragon® 6s Gen 4 pantalla flagship de 3500 nits HyperAI'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H4H1TD7F/?tag=tolees-21'
-descuento: '36.37'
-average: '389.31411764705888'
+descuento: '32.72'
+average: '388.2405555555556'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

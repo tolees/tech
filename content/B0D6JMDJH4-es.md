@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Auriculares tipo diadema
 - Diseño ergonómico
+- Auriculares tipo diadema
 - Sonido nítido y limpio
 
 [🛒 Comprar!!!]({{< param buyurl >}})

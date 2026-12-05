@@ -30,9 +30,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - 75 Stand Design - Brilliant design keeps the console standing firmly on tabletop
 - Wide Cutout for Game Card Slot - Keep your case on, swap your games effortlessly
-- Soft Material - Easy to fit, provides full protection
 - Improved Shoulder Button Design - No finger pinching
 - Textured Grips - Increases grip friction, handheld better, play better
+- Soft Material - Easy to fit, provides full protection
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F47KHPQG{{</world>}}

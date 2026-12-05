@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Candy ProWash 500 BR 49SBL8-S Lavadora 9 KG 1400 RPM Display Digital Conectividad WIFI 16 Ciclos Motor Inverter Inicio Diferido 24H Bloqueo Infantil Tambor 52 5cm 72 DB Blanco'
-date: 2026-12-01 14:00:38
+date: 2026-12-04 17:53:53
 image: 'https://m.media-amazon.com/images/I/31wkfYubpGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FXXN81XF/?tag=tolees-21'
 descuento: '26.46'
-average: '296.55000000000126'
+average: '296.68611111111227'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

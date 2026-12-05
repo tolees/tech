@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Compatible con AMD FreeSync Premium, listo para HDR
-- Diseño ergonómico: ajustes de inclinación
-- Saturación de color: 125 % sRGB
 - Frecuencia de actualización de 240 Hz, tiempo de respuesta de 1 ms
+- Saturación de color: 125 % sRGB
+- Diseño ergonómico: ajustes de inclinación
 - Panel VA 1500R de 27 pulgadas con resolución FHD
 
 [🛒 Visítala!!!]({{< param buyurl >}})

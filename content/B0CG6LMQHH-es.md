@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Garmin Vívoactive 5 Smartwatch con GPS Pantalla AMOLED Funciones esenciales de salud y forma física y hasta 11 días de autonomía Lila'
-date: 2026-12-03 22:25:54
+date: 2026-12-04 22:41:37
 image: 'https://m.media-amazon.com/images/I/31L8TqC61nL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CG6LMQHH/?tag=tolees-21'
 descuento: '31.25'
-average: '186.81400000000022'
+average: '185.45000000000022'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

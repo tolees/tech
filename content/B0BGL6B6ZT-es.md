@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Grupo Erik Dragon Ball Z Alfombrilla Ratón XXL - Alfombrilla Escritorio | Mouse Pad Gaming Protector Escritorio Tapete Escritorio Desk Mat Regalos Dragon Ball Regalos Anime 80x35 cm'
-date: 2026-12-03 18:39:26
+date: 2026-12-05 09:07:53
 image: 'https://m.media-amazon.com/images/I/51vp8+hq4eL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

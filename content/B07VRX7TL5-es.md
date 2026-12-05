@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Pure Gold Miel de Manuka Pura MGO 525+ 500 g cruda de Nueva Zelanda | MGO analizado en laboratorio sin pasteurizar trazable por GPS hasta la colmena criterios del MPI sin aditivos'
-date: 2026-12-02 09:40:05
+date: 2026-12-05 12:32:43
 image: 'https://m.media-amazon.com/images/I/41q7Np52P5L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07VRX7TL5/?tag=tolees-21'
 descuento: '31.31'
-average: '54.223333333333336'
+average: '51.8275'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

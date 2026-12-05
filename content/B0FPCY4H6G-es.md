@@ -31,8 +31,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 - Altavoces cuádruples, sonido inmersivo. Experiencia sonora mejorada con Dolby Atmos
 - 【Cuatro altavoces para un sonido estéreo envolvente】REDMI Pad 2 Pro es compatible con Dolby Atmos, lo que proporciona una experiencia de audio envolvente para películas, juegos y música. Sus cuatro altavoces ofrecen un sonido potente con un volumen máximo aumentado de hasta un 300%
 - Pantalla Crystal-Clear de 2.5K de 12,1". Imágenes suaves con tasa de refresco de hasta 120 Hz
-- Batería enorme de 12000 mAh (típ.). Carga rápida de 33W y carga inversa por cable de 27W
 - Procesador avanzado de 4 nm. Impulsado por Xiaomi HyperOS
+- Batería enorme de 12000 mAh (típ.). Carga rápida de 33W y carga inversa por cable de 27W
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FPCY4H6G{{</world>}}

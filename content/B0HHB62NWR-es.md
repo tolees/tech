@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Trust Orva Cargador USB C 65W GaN Carga Rapida Negro | Tamaño Pequeño 36x36x75 mm Smartphone Tablet Portátil Protege Contra Sobrecargas Cortocircuitos y Sobrecalentamiento'
-date: 2026-12-01 14:03:13
+date: 2026-12-04 14:34:06
 image: 'https://m.media-amazon.com/images/I/31rM-4xwjbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

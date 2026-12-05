@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Meta Glasses Gafas con IA Adventurer estándar Negra Gris polarizado | Rectangular cámara 12 MP vídeo 3K 6 micros hombre mujer ajustables varias lentes tecnología gafas de sol Bluetooth'
-date: 2026-12-01 18:03:55
+date: 2026-12-04 12:26:59
 image: 'https://m.media-amazon.com/images/I/21AdCiHWe9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

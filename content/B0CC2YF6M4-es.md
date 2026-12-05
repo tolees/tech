@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tableta gráfica
 - Modelo: Wacom CTC6110WLW2B
+- Tableta gráfica
 - Incluye lápiz de uso
 
 [🛒 Comprar!!!]({{< param buyurl >}})

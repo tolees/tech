@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Diseño energéticamente eficiente conforme a IEEE802.3az
-- Admite montaje de sobremesa o en pared
 - Configuración sencilla plug and play sin necesidad de instalar software ni ajustes adicionales
+- Admite montaje de sobremesa o en pared
 - 16 puertos Ethernet Gigabit
+- Diseño energéticamente eficiente conforme a IEEE802.3az
 - Funcionamiento silencioso
 
 [🛒 Aquí!!!]({{< param buyurl >}})

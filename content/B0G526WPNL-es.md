@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- La siguiente información se aplica a cada unidad del paquete
-- <br>Longitud del cable: 0,8 m. <br>Fuente de alimentación: cable
 - <br>Interfaz del dispositivo: USB
-- . <br>Tecnología de sensor de movimiento: optical
+- La siguiente información se aplica a cada unidad del paquete
 - <br>
+- . <br>Tecnología de sensor de movimiento: optical
+- <br>Longitud del cable: 0,8 m. <br>Fuente de alimentación: cable
 - <br>Recomendado para su uso con: comdora portátil
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

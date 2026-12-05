@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Bosch Placa de Inducción Serie 6 3 zonas Inteligente negro PIJ631HC1E | Controla tu placa desde el móvil y cocina más rápido con la función Sprint y su electrónica DirecSelect.'
-date: 2026-11-30 10:32:47
+date: 2026-12-05 10:37:52
 image: 'https://m.media-amazon.com/images/I/317m8y89TJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CZ3WH1M9/?tag=tolees-21'
 descuento: '30.59'
-average: '425.60499999999996'
+average: '423.63599999999997'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

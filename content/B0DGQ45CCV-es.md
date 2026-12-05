@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Carcasa
-- - Cristal: Fibra Acrílica
-- - Forma de la Carcasa: Rectangular
-- - Material de la Carcasa: Resín
 - - Color de la caja: Plata
+- Carcasa
+- - Forma de la Carcasa: Rectangular
+- - Cristal: Fibra Acrílica
+- - Material de la Carcasa: Resín
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0DGQ45CCV{{</world>}}

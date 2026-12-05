@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tasa de refresco de 144Hz, tiempo de respuesta de 1ms
-- Saturación de color: 104% sRGB
+- Diseño ergonómico: Ajustes de inclinación
 - Panel IPS de 23.8 pulgadas con resolución FHD
 - Soporta AMD FreeSync
-- Diseño ergonómico: Ajustes de inclinación
+- Tasa de refresco de 144Hz, tiempo de respuesta de 1ms
+- Saturación de color: 104% sRGB
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0GL9HQWDY{{</world>}}

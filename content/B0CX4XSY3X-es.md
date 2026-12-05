@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Funda Amazon Kindle fina y ligera plegable protege tu Kindle | Tela'
-date: 2026-12-03 09:51:30
+title: 'Funda Amazon Kindle para los modelos de 2024 y 2022 fina y ligera plegable protege tu Kindle | Tela'
+date: 2026-12-04 23:50:50
 image: 'https://m.media-amazon.com/images/I/41tZlrvAJ+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0CX4XSY3X-es Funda Amazon Kindle fina y ligera plegable protege tu...'
+slug: 'B0CX4XSY3X-es Funda Amazon Kindle para los modelos de 2024 y 2022 fina y...'
 sku: 'B0CX4XSY3X-es'
 tags: [ 'kindle','🇪🇸', ]
 actualPrice: 28.99 EUR
 currency: EUR
 price: 28.99
 comparePrice: 35.99 EUR
-prodname: 'Funda Amazon Kindle fina y ligera plegable protege tu Kindle | Tela'
+prodname: 'Funda Amazon Kindle para los modelos de 2024 y 2022 fina y ligera plegable protege tu Kindle | Tela'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX4XSY3X/?tag=tolees-21'
 descuento: '19.45'
-average: '30.208749999999871'
+average: '30.137058823529291'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REDMI 17 5G Smartphone 4+256GB Negro batería de 7500mAh carga de 45 W | Snapdragon® 4 Gen 5 con 5G Corning® Gorilla® Glass 7i pantalla inmersiva de 6 9" cámara dual AI de 50 MP'
-date: 2026-12-02 20:38:47
+date: 2026-12-04 20:18:53
 image: 'https://m.media-amazon.com/images/I/41DtKQUfkAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H712FRXP/?tag=tolees-21'
 descuento: '25.79'
-average: '226.4478571428574'
+average: '226.68400000000025'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

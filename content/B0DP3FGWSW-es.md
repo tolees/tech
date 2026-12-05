@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'OtterBox Funda Defender XT para Samsung Galaxy S25+ Claro/Negro | Con imanes Resistente a golpes y caídas Ultra-Reforzada Testada 7x con estándares Militares anticaídas'
-date: 2026-11-30 15:20:30
+date: 2026-12-05 15:20:31
 image: 'https://m.media-amazon.com/images/I/31TqLTScjOL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DP3FGWSW/?tag=tolees-21'
 descuento: '30.66'
-average: '38.863043478260899'
+average: '38.832500000000032'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

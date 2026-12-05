@@ -28,12 +28,12 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Dual expeed
 - Mas nitido que nunca
-- MONTURA TIPO F A MONTURA TIPO Z
 - Mas estable que nunca
-- Fotograma completo
+- Dual expeed
 - 14 FPS
+- Fotograma completo
+- MONTURA TIPO F A MONTURA TIPO Z
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09NT66XZQ{{</world>}}

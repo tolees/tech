@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Impedancia: 39Ω
+- Sensibilidad: 99db
 - Conexión: enchufe de 3,5 mm
 - Llaves de 9 mm hechas a mano
-- Sensibilidad: 99db
-- Impedancia: 39Ω
 - Respuesta de frecuencia: 20hz-20khz
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

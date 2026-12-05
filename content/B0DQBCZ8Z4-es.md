@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología exclusiva Cooler Boost 5
+- Procesador Ryzen 7 8845HS
 - 15.6" Full HD (1920x1080), 144 Hz de tasa de refresco, panel IPS-Level
 - El modo de gráficos discretos (diseño MUX) exprime el rendimiento al máximo
-- Procesador Ryzen 7 8845HS
+- Tecnología exclusiva Cooler Boost 5
 - Gráfica RTX 4060, GDDR6 8GB
 
 [🛒 Comprar!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funtaki Piano de teclado interactivo de 61 teclas para niños teclas iluminadas soporte MIDI 200 sonidos y canciones de demostración piano eléctrico portátil para edades de 3 a 7 años principiantes'
-date: 2026-12-04 07:04:04
+date: 2026-12-05 08:27:19
 image: 'https://m.media-amazon.com/images/I/411pg2sFFsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9YN444M/?tag=tolees-21'
 descuento: '26.66'
-average: '52.26'
+average: '51.949999999999996'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

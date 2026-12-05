@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'AOC Q27B36X Gaming Monitor 27 Pulgadas 144Hz Panel IPS 4ms GtG HDR10 2560x1440 HDMI 1x 2.0 DP 1x 1.4 Negro'
-date: 2026-11-25 08:34:25
+date: 2026-12-04 19:07:33
 image: 'https://m.media-amazon.com/images/I/41fSJ8qlrML._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G4N31XVY/?tag=tolees-21'
 descuento: '18.68'
-average: '105.74833333333335'
+average: '105.62714285714287'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

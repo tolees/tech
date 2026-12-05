@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech MK295 Silent QWERTY Español - Negro | Combo teclado y ratón inalámbricos SilentTouch seguimiento óptico 90% menos ruido'
-date: 2026-12-02 09:51:16
+date: 2026-12-05 13:41:00
 image: 'https://m.media-amazon.com/images/I/315dmBt5JfL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07W7KGYN1/?tag=tolees-21'
 descuento: '26.01'
-average: '27.748888888888882'
+average: '27.719843749999992'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

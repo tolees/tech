@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Color: Negro
 - Resistente y con diseño funcional
+- Color: Negro
 - Producto de alta calidad
 
 [🛒 Aquí!!!]({{< param buyurl >}})

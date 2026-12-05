@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Puerto Gigabit 10/100/1000mbps
-- AC750 WIFI
 - AV1000
+- AC750 WIFI
+- Puerto Gigabit 10/100/1000mbps
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08XNLZLJ3{{</world>}}

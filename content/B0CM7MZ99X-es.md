@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funda Amazon Kindle Paperwhite y Amazon Kindle Colorsoft Signature Edition solo modelos de 2024 | Funda protectora ligera plegable y resistente al agua | Piel prémium'
-date: 2026-12-02 21:26:49
+date: 2026-12-04 15:20:56
 image: 'https://m.media-amazon.com/images/I/41yiZPNaUuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

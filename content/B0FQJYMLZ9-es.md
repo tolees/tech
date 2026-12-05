@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Función Vapor Steam Lite con depósito interno de 200 ml ideal para cocciones más jugosas
 - Control remoto y recetas guiadas gracias a la conectividad Wi-Fi + Bluetooth con app hOn
 - Diseño elegante en negro con tirador inox y guía telescópica para mayor comodidad
-- Función Vapor Steam Lite con depósito interno de 200 ml ideal para cocciones más jugosas
 - Sistema de limpieza hidrolítica Aqualisis para un mantenimiento fácil y ecológico
 - Capacidad extra grande de 78L con 6 niveles de cocción para preparaciones simultáneas
 

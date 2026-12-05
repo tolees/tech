@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Samsung Galaxy Tab A11+ 128GB Tableta con IA Pantalla de 11" con 90 Hz 6GB de Memoria Altavoces Cuádruples Dolby Garantía del Fabricante 3 Años + 1 Año Extra Gris Versión Española'
-date: 2026-12-03 11:06:06
+date: 2026-12-04 18:40:16
 image: 'https://m.media-amazon.com/images/I/415qNA3oqCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G14W2ZWW/?tag=tolees-21'
 descuento: '25.96'
-average: '221.2800000000012'
+average: '222.00000000000114'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
