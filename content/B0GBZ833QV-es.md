@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sony LinkBuds Clip Auriculares Open-Ear Bluetooth | Auriculares Abiertos con Clip Llamadas Claras con IA conexión Multipunto IPX4 37h batería Lavanda'
-date: 2026-12-10 09:01:36
+date: 2026-12-11 14:05:35
 image: 'https://m.media-amazon.com/images/I/21mYhaegiAL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

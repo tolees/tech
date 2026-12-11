@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sony PS-LX3BT Tocadiscos Inalámbrico Bluetooth con Reproducción automática Transmisión por Correa Preamplificador Fonográfico Integrado 2 velocidades y Cubierta Antipolvo Negro'
-date: 2026-12-09 18:20:01
+date: 2026-12-10 19:22:41
 image: 'https://m.media-amazon.com/images/I/31sUuzvN7cL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GFG86MCK/?tag=tolees-21'
 descuento: '33.44'
-average: '198.99615384615385'
+average: '198.99642857142857'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

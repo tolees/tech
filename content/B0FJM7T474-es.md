@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Diseño elegante y refinado
-- Gran batería de 6000mAh (typ). Carga rápida de 33 W
-- Pantalla inmersiva de 6,9”
 - Cámara dual con IA de 50 MP
+- Pantalla inmersiva de 6,9”
+- Gran batería de 6000mAh (typ). Carga rápida de 33 W
 - Potente procesador octacore
 
 [🛒 Comprar!!!]({{< param buyurl >}})

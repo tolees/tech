@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Azmuth Power Bank 10000mAh Bateria Externa Carga Rapida con Dos Cable USB-C | para Magsafe Powerbank iPhone con Pantalla LED Stand Cargador Bateria Portatil para iPhone 18/17/16/15/14/13/12/Pro/Pro MAX'
-date: 2026-11-26 13:25:29
+date: 2026-12-10 12:41:26
 image: 'https://m.media-amazon.com/images/I/31NIXn5INYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

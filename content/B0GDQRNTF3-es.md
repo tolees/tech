@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SANDISK Extreme PRO Tarjeta SD UHS-I 128 GB lectura hasta 250 MB/s | V30 U3 C10 vídeo 4K UHD Escritura hasta 120 MB/s resistente a caídas agua y golpes'
-date: 2026-12-06 07:31:28
+date: 2026-12-11 07:36:53
 image: 'https://m.media-amazon.com/images/I/4187XrtBsQL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

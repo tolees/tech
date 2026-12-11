@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Sony BRAVIA KD65X75WL 65 Pulgadas TV LED con 4K HDR Google TV Procesador X1 Eco Pack Asistentes de Voz Bravia Core Marco Fino 65" 65 Inch'
-date: 2026-11-20 10:24:39
+date: 2026-12-10 16:02:53
 image: 'https://m.media-amazon.com/images/I/41zGEv0sQlL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0BYP2PVXK/?tag=tolees-21'
 descuento: '21.28'
-average: '750.64714285714319'
+average: '735.44125000000031'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

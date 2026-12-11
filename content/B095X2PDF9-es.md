@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CREATE/Record Player Retro/Tocadiscos Retro Blanco Roto/Diseño Vintage Bluetooth USB SD MicroSD Mp3 Sonido estéreo 3 velocidades de reproducción para Todo Tipo de vinilos'
-date: 2026-11-27 14:46:08
+date: 2026-12-11 07:26:41
 image: 'https://m.media-amazon.com/images/I/31pZfeFwgpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B095X2PDF9/?tag=tolees-21'
 descuento: '24.61'
-average: '53.45'
+average: '50.95'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

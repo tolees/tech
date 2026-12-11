@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EZVIZ C6N G1 3K 2-Pack Cámara Vigilancia WiFi Interior 360° Cámara IP Detección de Personas Visión Nocturna en Color Audio Bidireccional Seguimiento con Zoom Control Remoto para bebé/Negocio'
-date: 2026-12-09 09:46:52
+date: 2026-12-11 12:08:59
 image: 'https://m.media-amazon.com/images/I/417BZD2q90L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GF29R6CR/?tag=tolees-21'
 descuento: '31.25'
-average: '65.323333333333338'
+average: '64.528461538461542'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

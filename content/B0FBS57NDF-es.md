@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Energy Sistem RadioBeat Black | Auriculares Inalambricos Bluetooth Premium Ligeros 5.4 20H Autonomia Radio FM MicroSD MP3 Player hasta 128GB Multipoint'
-date: 2026-12-06 08:51:34
+date: 2026-12-11 08:56:55
 image: 'https://m.media-amazon.com/images/I/31QDv9+DAGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FBS57NDF/?tag=tolees-21'
 descuento: '23.34'
-average: '22.789999999999978'
+average: '22.813529411764687'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

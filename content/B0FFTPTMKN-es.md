@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Estructura reforzada
-- Integrado con interfaz de memoria de 8GB GDDR6 128bit
 - Sistema de refrigeración WINDFORCE
 - Alimentado por GeForce RTX 5050
 - Alimentado por la arquitectura NVIDIA Blackwell y DLSS 4
+- Estructura reforzada
+- Integrado con interfaz de memoria de 8GB GDDR6 128bit
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FFTPTMKN{{</world>}}

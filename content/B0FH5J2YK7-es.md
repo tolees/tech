@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Tapo C400 - Cámara de Vigilancia WiFi Exterior Batería 5200mAh 1080p | Detección de Movimiento y Personas. Batería hasta 180 Días. Visión Nocturna a Color. Admite MicroSD. Control App Tapo.'
-date: 2026-11-12 07:49:50
+date: 2026-12-10 12:40:11
 image: 'https://m.media-amazon.com/images/I/41JSYHPrh8L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FH5J2YK7/?tag=tolees-21'
 descuento: '27.00'
-average: '38.1425'
+average: '38.833999999999996'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

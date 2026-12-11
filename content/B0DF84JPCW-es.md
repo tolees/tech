@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Lenovo L27h-4A - Monitor QHD 27" IPS 4 Lados Ultrafinos HDMI - DP - USB-C 16:9 Tasa de Refresco 100 Hz Tiempo Respuesta 1ms Montaje VESA 100 mm Ajuste Inclinación/Altura/Pivote/Giro - Gris'
-date: 2026-12-07 10:15:41
+date: 2026-12-11 08:40:11
 image: 'https://m.media-amazon.com/images/I/41kbs7EI0aL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DF84JPCW/?tag=tolees-21'
 descuento: '23.95'
-average: '138.95555555555555'
+average: '141.34545454545452'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

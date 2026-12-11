@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - MI 33W WALL CHARGER (TYPE-A+TYPE-C) EU
-- Brand: Xiaomi
 - Diseño funcional
 - Alta calidad
+- Brand: Xiaomi
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B09DDDLZQW{{</world>}}

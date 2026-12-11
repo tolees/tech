@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Includes DLC & behind-the-scenes commentary from the creative team
-- A coming-of-age story about overcoming hardships and finding yourself
 - Unravel a mystery stretching back hundreds of years
+- A coming-of-age story about overcoming hardships and finding yourself
 - Beautiful character art and music
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

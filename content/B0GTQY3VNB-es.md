@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'MOUSE: P.I. For Hire - Switch 2'
-date: 2026-11-29 21:34:45
+date: 2026-12-11 14:01:48
 image: 'https://m.media-amazon.com/images/I/41zmk1HtUvL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0GTQY3VNB-es MOUSE: P.I. For Hire - Switch 2'
 sku: 'B0GTQY3VNB-es'
 tags: [ '2','switch','🇪🇸', ]
-actualPrice: 33.24 EUR
+actualPrice: 32.9 EUR
 currency: EUR
-price: 33.24
+price: 32.9
 comparePrice: 44.99 EUR
 prodname: 'MOUSE: P.I. For Hire - Switch 2'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GTQY3VNB/?tag=tolees-21'
-descuento: '26.12'
-average: '37.241904761904735'
+descuento: '26.87'
+average: '36.864347826086934'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

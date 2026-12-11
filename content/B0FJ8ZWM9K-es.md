@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Una combinación de simulador y juego de terror
-- Casos analizados por especialistas
 - Cartografía detallada de órganos y casos
+- Casos analizados por especialistas
 - Examina los informes, busca en los archivos, averigua el historial de la víctima.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

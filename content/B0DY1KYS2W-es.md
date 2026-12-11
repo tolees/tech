@@ -29,8 +29,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Batería de larga duración: hasta 16 horas de reproducción
-- Compatible con todos los DAW líderes
 - Conexión MIDI inalámbrica a través de Bluetooth
+- Compatible con todos los DAW líderes
 - Controlador MIDI inalámbrico y compacto
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Apple iPhone 14, 128 GB, color medianoche (renovado)
 - MÓVIL
 - Manzana
+- Apple iPhone 14, 128 GB, color medianoche (renovado)
 - Medianoche
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

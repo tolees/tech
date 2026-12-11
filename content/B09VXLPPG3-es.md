@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- PENTAX
 - Etui, Courroie de cou, Bouchon oeilleton, Bouchons lentilles
 - Instruments dastronomie
+- PENTAX
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B09VXLPPG3{{</world>}}

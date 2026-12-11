@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'EZVIZ Cámara Vigilancia WiFi Exterior 2K 360° C8C 3MP 2 Unidades | Detección Humana/Vehículo AI Seguimiento Automático WiFi con 2.4/5GHz Visión Nocturna Color Sirena y Luz Impermeable'
-date: 2026-12-07 14:36:11
+date: 2026-12-10 19:25:52
 image: 'https://m.media-amazon.com/images/I/41CmdXNPKqL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H5B8WRRV/?tag=tolees-21'
 descuento: '16.67'
-average: '77.847142857142856'
+average: '77.49'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

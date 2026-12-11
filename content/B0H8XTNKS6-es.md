@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'WOLFANG Soplador de Aire 110000 rpm 3 Velocidades Inalámbrico WE02 | Soplado potente y preciso para limpiar PC teclado coche y hogar; inalámbrico reutilizable y con 3 velocidades ajustables.'
-date: 2026-12-05 01:49:01
+date: 2026-12-11 09:48:26
 image: 'https://m.media-amazon.com/images/I/41JkomZkPCL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0H8XTNKS6-es WOLFANG Soplador de Aire 110000 rpm 3 Velocidades...'
 sku: 'B0H8XTNKS6-es'
 tags: [ 'teclado','🇪🇸', ]
-actualPrice: 26.59 EUR
+actualPrice: 19.76 EUR
 currency: EUR
-price: 26.59
+price: 19.76
 comparePrice: 39.99 EUR
 prodname: 'WOLFANG Soplador de Aire 110000 rpm 3 Velocidades Inalámbrico WE02 | Soplado potente y preciso para limpiar PC teclado coche y hogar; inalámbrico reutilizable y con 3 velocidades ajustables.'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H8XTNKS6/?tag=tolees-21'
-descuento: '33.51'
-average: '26.59'
+descuento: '50.59'
+average: '23.175'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

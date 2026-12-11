@@ -28,16 +28,16 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Altavoz: No
-- Identificador de llamada: Compatibilidad con identificador de llamada: sí
-- Indentificación de llamada audible: No
-- Tecla de navegación: Sí
-- Baterias no incluidas
 - Retro iluminación de LCD: ámbar
-- Jack de auriculares: No
-- Registro de llamada: 50 artículos (número y nombres)
+- Altavoz: No
 - Potenciado de Voz: No
+- Registro de llamada: 50 artículos (número y nombres)
 - Funciones: Múltiples teléfonos - 6; Bases múltiples - 3
+- Indentificación de llamada audible: No
+- Baterias no incluidas
+- Tecla de navegación: Sí
+- Identificador de llamada: Compatibilidad con identificador de llamada: sí
+- Jack de auriculares: No
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B005GGRN0S{{</world>}}

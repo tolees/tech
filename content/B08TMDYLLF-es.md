@@ -28,11 +28,11 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Carrera GO!!!
-- Nintendo Mario Kart - P-Wing - Mario
-- Ab 6 años
-- Autonélice de Mario Kart original
 - escala 1:43
+- Ab 6 años
+- Nintendo Mario Kart - P-Wing - Mario
+- Carrera GO!!!
+- Autonélice de Mario Kart original
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B08TMDYLLF{{</world>}}

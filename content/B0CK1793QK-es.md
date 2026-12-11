@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Telefono móvil
 - Color: negro
+- Telefono móvil
 - Capacidad: 128 GB
 
 [🛒 Aquí!!!]({{< param buyurl >}})

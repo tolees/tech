@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- Velocidad, distancia también en indoor
+- Registro de la frecuencia cardíaca en la muñeca
 - Compatible con Polar Balance
 - Analiza tu sueño al detalle con la función Sleep Plus
-- Registro de la frecuencia cardíaca en la muñeca
-- Velocidad, distancia también en indoor
 - GPS integrado, proporciona datos de velocidad, distancia, altimetría e inclinación y registro de actividad 24/7
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - El accesorio de agarre se ajusta a la cámara para facilitar su sujeción
-- Fabricado con materiales duraderos
 - Compatible con los modelos RX100, RX100 II y RX100 III
 - Se adapta fácilmente a la cámara
+- Fabricado con materiales duraderos
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B00KOUIBRU{{</world>}}

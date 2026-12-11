@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Diseño compacto y elegante: el teléfono es compacto como para ajustarse a espacios estrechos, su aspecto elegante queda bien con los interiores
-- Batería de 16h uso continuo y en espera de 200h
-- Agenda de 50 nombres y números y rellamada de 10 números de memoria
-- Fácil uso- Conéctalo a la corriente y listo
 - Teléfono Single: para utilizarlo como supletorio de tus otros teléfonos fijos
-- DECT con pantalla : LCD 1.6"
+- Diseño compacto y elegante: el teléfono es compacto como para ajustarse a espacios estrechos, su aspecto elegante queda bien con los interiores
+- Fácil uso- Conéctalo a la corriente y listo
+- Agenda de 50 nombres y números y rellamada de 10 números de memoria
 - Bloqueo de llamadas no deseadas: para dejar de recibir llamadas indeseadas
 - Modo ECO con un toque: ahorra de la batería y del consumo de luz
+- Batería de 16h uso continuo y en espera de 200h
+- DECT con pantalla : LCD 1.6"
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B00NW2R4XO{{</world>}}

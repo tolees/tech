@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Portátil Gaming Alienware 16 - Intel Core 7 240H RTX 5060 | 16GB RAM 1TB SSD 16" WQXGA 120Hz Windows 11 Home 3 meses de Game Pass'
-date: 2026-12-08 10:04:05
+date: 2026-12-10 12:46:15
 image: 'https://m.media-amazon.com/images/I/41QcDXPut1L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F9B66J9B/?tag=tolees-21'
 descuento: '18.60'
-average: '1067.8400000000008'
+average: '1081.25925925926'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

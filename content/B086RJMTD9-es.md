@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Razer Gigantus V2 Medium - Alfombrilla Suave Gaming para Ratón óptima rapidez y Control - Medidas 360 x 270 x 3 mm Grosor - Goma Antideslizante - Tela Texturizada de microtejidos Negro'
-date: 2026-12-09 06:21:18
+date: 2026-12-11 11:32:50
 image: 'https://m.media-amazon.com/images/I/31boW0JHt9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B086RJMTD9/?tag=tolees-21'
 descuento: '23.35'
-average: '10.875'
+average: '10.634285714285715'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

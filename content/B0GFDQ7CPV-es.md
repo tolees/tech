@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'YAMAHA PSR-E483 Teclado Portátil Moderno Negro | 61 Teclas Sensibles a la Pulsación 860 Voces 15 Super Articulation Lite 345 Estilos Altavoces Alta Potencia USB-C'
-date: 2026-12-09 13:36:06
+date: 2026-12-11 11:01:23
 image: 'https://m.media-amazon.com/images/I/4153admDVbL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GFDQ7CPV/?tag=tolees-21'
 descuento: '16.12'
-average: '320.02500000000003'
+average: '301.70000000000005'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
