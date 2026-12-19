@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'SoundPEATS Air6 HS Cascos Semiabiertos，Audio Lossless LDAC y Hi-Res | Controlador Biomagnético Triple de 13mm Bluetooth 6.0 Cancelación de Ruido 4 Mic 45H IPX5 Carga Rápida'
-date: 2026-12-16 15:23:44
+date: 2026-12-18 14:55:01
 image: 'https://m.media-amazon.com/images/I/31GseuE5r9L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Funda de trasporte rigida para Nintendo Switch
-- Material ultrarresistente
 - Compartimento interior para los juegos
 - Compatible con los mandos Joy-Con de las consolas NINTENDO Switch, NINTENDO Switch MODELO OLED y NINTENDO Switch Lite
+- Material ultrarresistente
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0DHH5CV8H{{</world>}}

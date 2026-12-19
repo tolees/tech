@@ -28,8 +28,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Modelo: PROMP225
 - Monitor de visualización
+- Modelo: PROMP225
 - Imagen definida
 
 [🛒 Visítala!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Marca: Lenovo
 - 40as0090eu
 - Producto fabricado pensando en sus necesidades
+- Marca: Lenovo
 - de calidad
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

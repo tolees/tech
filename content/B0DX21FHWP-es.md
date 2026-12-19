@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Garmin Descent G2 Smartwatch de Buceo Resistente con GPS Rosa | Pantalla AMOLED Múltiples Modos de Buceo Clasificación 10 ATM Funciones de Salud y Bienestar hasta 10 días de autonomía'
-date: 2026-12-09 06:17:24
+date: 2026-12-18 17:24:40
 image: 'https://m.media-amazon.com/images/I/31l7898qBpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DX21FHWP/?tag=tolees-21'
 descuento: '19.24'
-average: '572.04'
+average: '556.34333333333325'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Zacro Cámara Bebé Coche Asiento Trasero HD 1080P Espejo Retrovisor Camara Bebe Pantalla 4.3 USB-C Plug and Play Monitores de Bebé para Coche con Visión Nocturna Ángulo de Visión Amplio'
-date: 2026-12-17 11:29:06
+date: 2026-12-18 12:53:33
 image: 'https://m.media-amazon.com/images/I/41YcqfFX3lL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FNMQCRCV/?tag=tolees-21'
 descuento: '32.38'
-average: '34.2675'
+average: '33.227999999999994'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

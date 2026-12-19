@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Para anotaciones y planificación diaria
 - Para tomar notas
+- Para anotaciones y planificación diaria
 - Cuaderno en blanco
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

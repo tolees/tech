@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Sensibilidad: 99db
+- Respuesta de frecuencia: 20hz-20khz
 - Impedancia: 39Ω
 - Llaves de 9 mm hechas a mano
-- Respuesta de frecuencia: 20hz-20khz
 - Conexión: enchufe de 3,5 mm
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

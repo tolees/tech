@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Soundcore Anker 2 Altavoz Bluetooth Portátil con Sonido Estéreo de 12 W BassUp IPX7 Resistente al Agua 24 Horas Reproducción Emparejamiento Inalámbrico para Hogar Exterior y Viaje'
-date: 2026-06-23 16:51:10
+title: 'Soundcore Anker 2 Altavoz Bluetooth Portátil 12 W BassUp IPX7 Beige | Sonido estéreo 24 Horas de reproducción y emparejamiento estéreo inalámbrico protección contra el Agua IPX7'
+date: 2026-12-18 10:05:49
 image: 'https://m.media-amazon.com/images/I/31BRYL8O8jL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0FRRMD96F-es Soundcore Anker 2 Altavoz Bluetooth Portátil con Sonido...'
+slug: 'B0FRRMD96F-es Soundcore Anker 2 Altavoz Bluetooth Portátil 12 W BassUp...'
 sku: 'B0FRRMD96F-es'
 tags: [ 'altavoz','bluetooth','🇪🇸', ]
-actualPrice: 24.69 EUR
+actualPrice: 27.99 EUR
 currency: EUR
-price: 24.69
-comparePrice: 32.99 EUR
-prodname: 'Soundcore Anker 2 Altavoz Bluetooth Portátil con Sonido Estéreo de 12 W BassUp IPX7 Resistente al Agua 24 Horas Reproducción Emparejamiento Inalámbrico para Hogar Exterior y Viaje'
+price: 27.99
+comparePrice: 33.99 EUR
+prodname: 'Soundcore Anker 2 Altavoz Bluetooth Portátil 12 W BassUp IPX7 Beige | Sonido estéreo 24 Horas de reproducción y emparejamiento estéreo inalámbrico protección contra el Agua IPX7'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FRRMD96F/?tag=tolees-21'
-descuento: '25.16'
-average: '26.6649999999999'
+descuento: '17.65'
+average: '26.929999999999918'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Graves Potentes: La tecnología BassUp de Anker ofrece una amplia gama de sonidos, con bajos profundos.
-- Tecnología Portátil: Altavoz Bluetooth de Anker Soundcore 2, lleva tu música a cualquier lugar con un diseño ultracompacto, ligero y resistente al agua con certificación IPX7. Con un peso de solo 360 g, es ideal para cualquier fiesta o reunión.
-- Duración Extendida: La innovadora tecnología de batería de Anker ofrece más de 20 horas de reproducción continua, suficiente para disfrutar de 500 canciones. Perfecto para celebraciones sin interrupciones.
-- Paquete Completo: Incluye el altavoz Bluetooth Anker SoundCore 2, un cable micro USB, manual de instrucciones y una garantía de 18 meses.
-- Conexión perfecta: Este altavoz portátil utiliza la misma construcción y claridad que el SoundCore original, mejorado con controladores de alto rendimiento de 12 W (2 x 6 W). Disfruta de una conexión Bluetooth estable para un sonido nítido y sin distorsiones en todo momento.
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FRRMD96F{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cinta de Correr Plegable para Casa HOMETRO 5 en 1 con Inclinación del 9% y Motor Silencioso de 2.5HP Walkpad Plegable hasta 12 km/h Pantalla LED y Bluetooth con App'
-date: 2026-12-15 11:01:42
+date: 2026-12-18 08:54:45
 image: 'https://m.media-amazon.com/images/I/41fe6LD9XpL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GZ32CH84/?tag=tolees-21'
 descuento: '25.07'
-average: '202.9'
+average: '197.70333333333335'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

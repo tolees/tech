@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazon Basics Teclado con Cable USB y Base Fina diseño español Negro Mate'
-date: 2026-12-17 17:44:40
+date: 2026-12-18 20:48:13
 image: 'https://m.media-amazon.com/images/I/41nrRdHv6sL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CSYQWWTZ/?tag=tolees-21'
 descuento: '29.98'
-average: '9.81'
+average: '9.5175000000000019'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

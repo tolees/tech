@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Tipo de producto: CELLULAR PHONE
-- Apple iPhone 13, 128GB, Verd - Reacondicionado
 - Color: verde
+- Apple iPhone 13, 128GB, Verd - Reacondicionado
+- Tipo de producto: CELLULAR PHONE
 - Marca: Apple
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

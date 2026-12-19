@@ -29,9 +29,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - Conviértete en un verdadero samurái
-- Diabluras de samuráis para todos
-- Destapa el malvado complot
 - Protege los humildes asentamientos
+- Destapa el malvado complot
+- Diabluras de samuráis para todos
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FHBDGYT4{{</world>}}

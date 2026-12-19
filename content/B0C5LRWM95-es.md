@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'cimetech Alfombrilla Ratón Mouse Pad Fibra Extrafina Alfombrilla para Computadora con Base de Goma Antideslizante para Ratón con Cable o Inalámbrico PC/Mac 23x18x0.1cm Ultradelgado Negro'
-date: 2026-12-10 06:37:17
+date: 2026-12-18 11:37:23
 image: 'https://m.media-amazon.com/images/I/31rVQ5+dIYL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C5LRWM95/?tag=tolees-21'
 descuento: '34.54'
-average: '5.370000000000001'
+average: '5.3544444444444457'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

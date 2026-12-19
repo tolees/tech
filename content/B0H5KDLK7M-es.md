@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Xiaomi Redmi Watch 6 Lite hasta 18 días de autonomía Negro | Smartwatch Hombre y Mujer Monitor de Actividad AMOLED 1 96" FC y Sueño 150+ Deportes GNSS 5 Sistemas 5ATM Llamadas BT'
-date: 2026-12-16 09:18:48
+date: 2026-12-18 19:00:40
 image: 'https://m.media-amazon.com/images/I/41qF3WI4koL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H5KDLK7M/?tag=tolees-21'
 descuento: '18.70'
-average: '59.2925'
+average: '59.026666666666664'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

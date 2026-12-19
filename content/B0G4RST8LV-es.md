@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Garmin inReach Mini 3 comunicación por satélite con SOS | Sistema compacto de comunicación por satélite con SOS fotos y mensajes de voz hasta 350 horas de autonomía'
-date: 2026-12-16 20:26:18
+date: 2026-12-18 15:53:34
 image: 'https://m.media-amazon.com/images/I/31pFvYsvGUL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

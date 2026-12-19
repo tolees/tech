@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'DELL 24 Monitor - SE2426HS Full HD 1920x1080 144Hz IPS 1ms MPRT | AMD FreeSync Ajuste de Altura VESA 100x100mm 2 HDMI 3 Años de Garantía Negro'
-date: 2026-12-09 17:16:33
+date: 2026-12-18 16:49:39
 image: 'https://m.media-amazon.com/images/I/416E60FWkwL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

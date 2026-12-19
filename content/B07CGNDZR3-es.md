@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Logitech G G305 Lightspeed Ratón Gaming Inalámbrico'
-date: 2026-09-07 09:37:41
+title: 'Logitech G G305 Lightspeed Ratón Gaming Inalámbrico Hero 12K Negro | 12.000 DPI ratón con botones laterales batería de 250 h 6 botones programables memoria integrada PC/Mac 1 ms 99 g'
+date: 2026-12-18 11:13:15
 image: 'https://m.media-amazon.com/images/I/31zy93Vq31L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B07CGNDZR3-es Logitech G G305 Lightspeed Ratón Gaming Inalámbrico'
+slug: 'B07CGNDZR3-es Logitech G G305 Lightspeed Ratón Gaming Inalámbrico Hero...'
 sku: 'B07CGNDZR3-es'
 tags: [ 'logitech','ratón','🇪🇸', ]
-actualPrice: 42.96 EUR
+actualPrice: 38.95 EUR
 currency: EUR
-price: 42.96
+price: 38.95
 comparePrice: 59.99 EUR
-prodname: 'Logitech G G305 Lightspeed Ratón Gaming Inalámbrico'
+prodname: 'Logitech G G305 Lightspeed Ratón Gaming Inalámbrico Hero 12K Negro | 12.000 DPI ratón con botones laterales batería de 250 h 6 botones programables memoria integrada PC/Mac 1 ms 99 g'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07CGNDZR3/?tag=tolees-21'
-descuento: '28.39'
-average: '41.9402380952381'
+descuento: '35.07'
+average: '41.804318181818182'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,12 +28,6 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Ligero: En Logitech G, un ratón inalámbrico para gaming no tiene que ser pesado; G305 es ligero, apenas pesa 99 gramos con su diseño mecánico ligero y al uso eficiente de la pila
-- SIN CABLES, SIN LIMITES: La marca de accesorios inalámbricos para gaming vendida: Basado en datos de ventas agregados independientes (febr. 2019 - febr. 2020) de teclados, ratones y auriculares para PC gaming inalámbricos en unidades
-- Juega en Cualquier Lugar: El diseño ligero, compacto y duradero, y el almacenamiento integrado para el nano receptor USB hacen de G305 un gran compañero de viaje
-- Tecnología Inalámbrica LIGHTSPEED: La latencia hace la diferencia, LIGHTSPEED es una solución inalámbrica de calidad profesional que ofrece un rendimiento similar al de la tecnología con cable
-- Sensor HERO: El sensor HERO de generación ofrece hasta 10 veces más eficiencia energética que las generaciones anteriores; este sensor óptico es capaz de una precisión y capacidad de respuesta óptimos con una precisión de 400 ips y una sensibilidad de hasta 12.000 DPI
-- Duración de Pilas Extralarga: El sensor HERO y la tecnología inalámbrica LIGHTSPEED ofrecen una eficiencia extrema, permite hasta 250 horas de uso con una sola pila AA
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B07CGNDZR3{{</world>}}

@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Velocidad de impresión blanco-nero: 1.3 pages_per_minute
 - Wi-Fi, USB-C, lector de tarjetas de memoria, pantalla LCD de 8,9.cm
 - Impresora fotográfica compacta con sublimación de tinta
 - Impresión fotográfica en tamaño postal, tarjeta de crédito y miniadhesivos
+- Velocidad de impresión blanco-nero: 1.3 pages_per_minute
 - Velocidad de impresión color: 1.3 pages_per_minute
 
 [🛒 Visítala!!!]({{< param buyurl >}})

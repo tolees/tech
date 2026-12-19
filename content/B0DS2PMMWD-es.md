@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Respuesta rápida de 0,5 ms (MPRT) para una imagen nítida y un juego fluido
 - IPS rápido
-- HDR10: alto rango dinámico para mejorar el color y el contraste, brindando una experiencia de visualización más vívida.
 - Adaptive Sync Sincroniza la frecuencia de actualización de la pantalla con la tarjeta gráfica para eliminar el desgarro y la tartamudez de la pantalla.
+- Respuesta rápida de 0,5 ms (MPRT) para una imagen nítida y un juego fluido
+- HDR10: alto rango dinámico para mejorar el color y el contraste, brindando una experiencia de visualización más vívida.
 - Frecuencias de actualización de 180 Hz para imágenes brillantes y ultrasuaves
 
 [🛒 Visítala!!!]({{< param buyurl >}})

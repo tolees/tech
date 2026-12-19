@@ -29,9 +29,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Rango ESRB: M (maduro)
-- Clasificación PEGI: 18
 - Edición del juego: básica
 - Plataforma: PlayStation 4
+- Clasificación PEGI: 18
 - Género: acción/aventura
 
 [🛒 Aquí!!!]({{< param buyurl >}})

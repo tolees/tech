@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Haier FD 70 Series 7 HFW7720EWMP - Frigorífico con Dispensador de Agua Conectividad WIFI Puerta Francesa Cajones Direct Access Motor Inverter Total No Frost 477L Ancho 70 cm Alto 2 m Inox'
-date: 2026-12-13 14:13:15
+date: 2026-12-18 14:17:30
 image: 'https://m.media-amazon.com/images/I/21LRaTfKu+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B09F3LBNX3/?tag=tolees-21'
 descuento: '15.00'
-average: '923.12460317460409'
+average: '920.32507692307775'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

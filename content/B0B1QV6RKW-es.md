@@ -29,9 +29,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Utiliza película instax mini del tamaño de una tarjeta de crédito, no incluída en la impresora: tamaño foto 54mm (ancho) x 86mm (alto). Tamaño imagen 46mm (ancho) x 62mm (alto).
-- Una impresora portátil que te permite hacer fotos instax mini directamente desde tu smartphone. También te permite imprimir desde tus cuentas de instagram y Facebook y cámaras Fujifilm compatibles a través de la App.
-- Imágenes compatibles 800 x 600 píxeles y 320 ppp.
 - Nuevo modo de impresión AR (Realidad Aumentada), que añade burbujas, pétalos, neón y mucho más a tus fotografías.
+- Imágenes compatibles 800 x 600 píxeles y 320 ppp.
+- Una impresora portátil que te permite hacer fotos instax mini directamente desde tu smartphone. También te permite imprimir desde tus cuentas de instagram y Facebook y cámaras Fujifilm compatibles a través de la App.
 - Batería Recargable Fujifilm NP-45s Lithium (Li-Ion).
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

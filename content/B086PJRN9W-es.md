@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Router wifi de malla eero 6 de Amazon | Con Ethernet de 500 Mb/s 420 m2 de cobertura y capacidad para conectar más de 75 dispositivos | pack de 3 modelo de 2021'
-date: 2026-12-16 07:20:59
+date: 2026-12-18 10:50:44
 image: 'https://m.media-amazon.com/images/I/217Ut0nRGGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B086PJRN9W/?tag=tolees-21'
 descuento: '34.62'
-average: '205.2166176470607'
+average: '204.21014285714469'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

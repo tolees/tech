@@ -1,25 +1,25 @@
 ---
 layout: post
 title: 'Samsung Torre de Sonido MX-ST50F/ZF Certificado IPX4 y Sound Tower App | Party Lights 18h de autonomía 3 Modos de Base Certificado IPX4 Sound Tower App'
-date: 2026-11-20 20:47:28
-image: 'https://m.media-amazon.com/images/I/31RMjIC7q3L._SL500_._SL400_.jpg'
+date: 2026-12-19 00:44:05
+image: 'https://m.media-amazon.com/images/I/31MWccHw89L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
 slug: 'B0G2Y159WY-es Samsung Torre de Sonido MX-ST50F/ZF Certificado IPX4 y...'
 sku: 'B0G2Y159WY-es'
 tags: [ 'samsung','🇪🇸', ]
-actualPrice: 249.0 EUR
+actualPrice: 325.0 EUR
 currency: EUR
-price: 249.0
+price: 325.0
 comparePrice: 499.0 EUR
 prodname: 'Samsung Torre de Sonido MX-ST50F/ZF Certificado IPX4 y Sound Tower App | Party Lights 18h de autonomía 3 Modos de Base Certificado IPX4 Sound Tower App'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0G2Y159WY/?tag=tolees-21'
-descuento: '50.10'
-average: '260.65000000000003'
+descuento: '34.87'
+average: '282.1'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

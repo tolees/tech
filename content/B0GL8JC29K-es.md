@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Virtua Fighter 5 R.E.V.O. World Stage 30th Anniversary Edition - Switch 2'
-date: 2026-12-16 08:16:45
+date: 2026-12-18 09:37:36
 image: 'https://m.media-amazon.com/images/I/518ctY4nhgL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GL8JC29K/?tag=tolees-21'
 descuento: '26.09'
-average: '41.05166666666662'
+average: '40.736153846153805'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

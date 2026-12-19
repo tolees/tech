@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Largo estándar
+- Sin mangas
 - Ajuste estándar
 - Detalles de la marca PUMA
-- Sin mangas
+- Largo estándar
 - Cuello redondo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

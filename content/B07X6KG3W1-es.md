@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - Advanced remote control app (pioneer arco)
-- Usb frontal
 - Bluetooth
+- Usb frontal
 - Ranura para cd
 - Entrada auxiliar
 

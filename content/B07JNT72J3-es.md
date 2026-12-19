@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Cecotec Radiador Eléctrico Bajo Consumo Ready Warm 6650 Crystal Connection. Wifi 1000 W Termostato Regulable Temporizador Soporte de pie Protección sobrecalentamiento Blanco'
-date: 2026-12-13 13:45:26
+date: 2026-12-18 07:37:11
 image: 'https://m.media-amazon.com/images/I/31koV-r4q6L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07JNT72J3/?tag=tolees-21'
 descuento: '26.76'
-average: '71.542400000000015'
+average: '71.791111111111121'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

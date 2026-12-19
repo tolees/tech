@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Amazfit Active 2 Premium Reloj Inteligente 44mm NFC GPS Batería 10 Días | Pantalla AMOLED 1.32" Mapas Offline 160+ Deportivos Resistente al Agua 5 ATM Smartwatch para Hombre Mujer'
-date: 2026-12-17 20:11:01
+date: 2026-12-18 22:46:30
 image: 'https://m.media-amazon.com/images/I/41KwC6z5KVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DSPVK9QJ/?tag=tolees-21'
 descuento: '19.84'
-average: '100.99932203389858'
+average: '101.10196721311502'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

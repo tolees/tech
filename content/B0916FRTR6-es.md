@@ -30,9 +30,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Duración de la batería: hasta 15 horas
 - Resistente a la lluvia (IPX4)
-- Bluetooth 5.0 Clase 1
 - Control remoto y micrófono para smartphones, control de un botón
 - Compatible con iOS, Android y Windows
+- Bluetooth 5.0 Clase 1
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B0916FRTR6{{</world>}}

@@ -28,14 +28,14 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Sistema operativo: Android 13.0
+- Descripción de la cámara: frontal
+- Tecnología de red inalámbrica: CDMA
 - Tecnología de conectividad: USB
 - Capacidad de almacenamiento de memoria: 512.0 GB
 - Dimensiones del artículo: 0 cm
 - Tamaño de la pantalla: 7.6 pulgadas
+- Sistema operativo: Android 13.0
 - Restricciones de transporte: {modes:["NONE"],eval attrs:{{4AEA6u6jgYPen4a+nN6ahI6RaGF6bWF0U3ltYm9sVGFibGWFIQGIIV7eoabdskg/8Cj1wo9cKbNxXa9xOKXdskhdh.com AMQAA. xxNA ==}}}}
-- Descripción de la cámara: frontal
-- Tecnología de red inalámbrica: CDMA
 - Proveedor inalámbrico: todos los operadores
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

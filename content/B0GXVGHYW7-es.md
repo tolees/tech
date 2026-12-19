@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'XGIMI Titan Noir Proyector 4K RGB Triple Láser 3D Cine en Casa Lens Shift | 4800 Lúmenes ISO Contraste Nativo 7000:1 Doble Iris Dolby Vision IMAX Enhanced Altavoz Harman Kardon Gaming 240Hz/1ms'
-date: 2026-12-10 06:31:53
+date: 2026-12-18 16:25:33
 image: 'https://m.media-amazon.com/images/I/31ldo3GUxIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

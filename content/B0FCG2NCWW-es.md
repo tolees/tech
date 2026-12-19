@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Windows 11 Home
-- Procesador Intel Core i5-1334U (hasta 4,6 GHz con tecnología Intel Turbo Boost, 12 MB de caché L3, 10 núcleos, 12 subprocesos)
-- Almacenamiento de datos SSD de 512 GB PCIe NVMe M.2
 - 16 GB (2 x 8 GB) Memoria RAM DDR4-3200 MHz
+- Almacenamiento de datos SSD de 512 GB PCIe NVMe M.2
+- Procesador Intel Core i5-1334U (hasta 4,6 GHz con tecnología Intel Turbo Boost, 12 MB de caché L3, 10 núcleos, 12 subprocesos)
+- Windows 11 Home
 - Gráficos Integrados Intel Iris Xᵉ
 
 [🛒 Visítala!!!]({{< param buyurl >}})

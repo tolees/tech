@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Para papel de tamaño A4
 - Impresora láser
+- Para papel de tamaño A4
 - Adecuado para oficinas o el hogar
 
 [🛒 Comprar!!!]({{< param buyurl >}})

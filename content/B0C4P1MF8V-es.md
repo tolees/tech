@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Enabot EBO SE Robot Cámara Mascotas 1080P Compañero Móvil para Mascotas | Movilidad en casa Audio bidireccional Visión Nocturna Memoria Local Recarga Auto Regalo fam/Mascotas a Distancia'
-date: 2026-12-11 10:09:25
+date: 2026-12-18 06:08:11
 image: 'https://m.media-amazon.com/images/I/41YPE4ELhrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0C4P1MF8V/?tag=tolees-21'
 descuento: '21.01'
-average: '116.26000000000181'
+average: '115.40384615384789'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

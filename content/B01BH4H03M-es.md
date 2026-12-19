@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Producto de alta calidad
 - Color: Negro
+- Producto de alta calidad
 - Resistente y con diseño funcional
 
 [🛒 Aquí!!!]({{< param buyurl >}})

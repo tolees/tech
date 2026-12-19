@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Smartphone realme P4X 4G 4GB+128GB Pantalla LCD 120Hz 6 8" 7500mAh Carga rápida 45W Carga inversa 6W Antichoque MIL-STD 810H IP64 Sistema Next IA Azul Fantasma Sin Cargador'
-date: 2026-12-17 07:36:04
+date: 2026-12-18 09:43:21
 image: 'https://m.media-amazon.com/images/I/415GXiDBEVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
