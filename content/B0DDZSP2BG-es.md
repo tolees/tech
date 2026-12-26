@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - 1 x PCIe 5.0 x16 + 1 x PCIe 4.0 x16 (max. x4)
-- Socket AM5
 - Procesador AMD Ryzen series 9000 & 8000 & 7000
 - DDR5 Dual channel
+- Socket AM5
 - 1 x HDMI 2.1;2 x puertos USB4 compatibles con salidas de pantalla USB Type-C
 
 [🛒 Visítala!!!]({{< param buyurl >}})

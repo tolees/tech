@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Diseño completamente reversible
-- Bolsillo externo para almacenamiento extra
-- Espacio para una consola Switch 2 y accesorios (base, mando, cable de alimentación, juegos, etc.)
 - 3 compartimentos acolchados
 - Asa de transporte interior
+- Bolsillo externo para almacenamiento extra
+- Espacio para una consola Switch 2 y accesorios (base, mando, cable de alimentación, juegos, etc.)
 - Licencia oficial de Nintendo
 
 [🛒 Aquí!!!]({{< param buyurl >}})

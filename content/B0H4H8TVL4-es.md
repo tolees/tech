@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REDMI Note 17 5G Smartphone 6+128GB Turquesa Cielo batería de 7700mAh | Snapdragon® 4 Gen 4 Carga Turbo 45 W AMOLED FHD+ 6 99" con protección Ocular HyperOS IP65 cámara 50 MP'
-date: 2026-12-20 14:09:36
+date: 2026-12-25 19:16:57
 image: 'https://m.media-amazon.com/images/I/410QL9fHiGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H4H8TVL4/?tag=tolees-21'
 descuento: '31.44'
-average: '261.50666666666712'
+average: '260.27200000000045'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

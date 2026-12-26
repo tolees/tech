@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Potente procesador octacore
-- Cámara dual con IA de 50 MP
-- Diseño elegante y refinado
 - Gran batería de 6000mAh (typ). Carga rápida de 33 W
+- Diseño elegante y refinado
+- Cámara dual con IA de 50 MP
 - Pantalla inmersiva de 6,9”
+- Potente procesador octacore
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0FJMBN92K{{</world>}}

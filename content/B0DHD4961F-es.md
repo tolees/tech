@@ -28,8 +28,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Monitor desktop
 - 27"
+- Monitor desktop
 - Technology IPS
 - QHD LED
 - 100Hz

@@ -28,15 +28,15 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Potenciado de Voz: No
+- Jack de auriculares: No
+- Funciones: Múltiples teléfonos - 6; Bases múltiples - 3
+- Tecla de navegación: Sí
+- Registro de llamada: 50 artículos (número y nombres)
 - Indentificación de llamada audible: No
+- Retro iluminación de LCD: ámbar
 - Identificador de llamada: Compatibilidad con identificador de llamada: sí
 - Baterias no incluidas
-- Tecla de navegación: Sí
-- Retro iluminación de LCD: ámbar
-- Registro de llamada: 50 artículos (número y nombres)
-- Potenciado de Voz: No
-- Funciones: Múltiples teléfonos - 6; Bases múltiples - 3
-- Jack de auriculares: No
 - Altavoz: No
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

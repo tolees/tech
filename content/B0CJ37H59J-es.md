@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Impresora láser
 - Adecuado para oficinas o el hogar
 - Para papel de tamaño A4
-- Impresora láser
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CJ37H59J{{</world>}}

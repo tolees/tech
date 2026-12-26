@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Detalles de la marca PUMA
-- Recomendado para: pisada neutra
 - Con cordones
+- Detalles de la marca PUMA
 - Ancho estándar
+- Recomendado para: pisada neutra
 - Drop del talón a los dedos: 6 mm
 
 [🛒 Aquí!!!]({{< param buyurl >}})

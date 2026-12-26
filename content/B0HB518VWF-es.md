@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'YISH 45W Cargador USB C GAN PD Cargador Tipo C Carga Rapida Enchufe Cabezal | USB C Cargador Movil Carga Rapida Compatible con iPhone 18 17 16 Pro MAX Duo Samsung S26 S25 S24 MacBook con 1M Cable USB C'
-date: 2026-12-23 09:54:26
+date: 2026-12-25 03:50:45
 image: 'https://m.media-amazon.com/images/I/31yYrwFFCuL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'XIAOMI Smart Band 11 Active monitorización fitness Negro | Pantalla 1 47" 60Hz acabado metálico seguimiento de salud multidimensional 21 días de batería 50 deportes 5ATM'
-date: 2026-12-23 16:42:38
+date: 2026-12-25 07:59:04
 image: 'https://m.media-amazon.com/images/I/41b6pwUSlkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FBWG7S2Y/?tag=tolees-21'
 descuento: '16.67'
-average: '25.124444444444446'
+average: '25.1'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

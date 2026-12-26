@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Bluetooth
-- Usb
-- Compatible ios y android
-- Pioneer smart sync app
 - Potencía 4x50w
+- Usb
+- Bluetooth
+- Pioneer smart sync app
+- Compatible ios y android
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07X7ZRDHH{{</world>}}

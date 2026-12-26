@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
+- Remake uno de los juegos más queridos por los fans
+- Vista en tercera persona
 - Dos personajes icónicos de la serie: Jill Valentine y el Nemesis
 - ¡Aún más acción!
-- Vista en tercera persona
-- Remake uno de los juegos más queridos por los fans
 - Motor re motor, utilizado para Resident evil 2 y Resident evil 7
 
 [🛒 Visítala!!!]({{< param buyurl >}})

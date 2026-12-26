@@ -28,10 +28,10 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Velocidad de escritura 8x
-- Lectura silenciosa
-- Compatible con Win 10 & MAC OS
 - Un compañero cómodo para los ordenadores portátiles ultrafinos
+- Compatible con Win 10 & MAC OS
+- Lectura silenciosa
+- Velocidad de escritura 8x
 - Conectividad TV et Protection y Soporte M-DISC
 
 [🛒 Visítala!!!]({{< param buyurl >}})

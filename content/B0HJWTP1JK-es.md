@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POCO X8 smartphone 6G+128GB blanco batería de 8340 mAh y carga de 67 W | Pantalla AMOLED de 6 83" 1 5K con protección Ocular Snapdragon® 6s Gen 4 cámara OIS de 50 MP 3500 nits HyperOS 3'
-date: 2026-12-22 17:18:57
+date: 2026-12-25 17:15:52
 image: 'https://m.media-amazon.com/images/I/41LBeosusjL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

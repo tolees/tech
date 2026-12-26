@@ -28,11 +28,11 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Entrada auxiliar
 - Ranura para cd
-- Bluetooth
 - Usb frontal
+- Bluetooth
 - Advanced remote control app (pioneer arco)
+- Entrada auxiliar
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B07X6KG3W1{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'POCO X8s smartphone 8+256 GB blanco 6330 mAh pantalla de gama alta | 5G diseño compacto de 6 35" pantalla de 120 Hz Snapdragon® 7 Gen 4 triple cámara de 50 MP y HyperCharge de 100 W'
-date: 2026-11-27 20:00:16
+date: 2026-12-25 11:30:31
 image: 'https://m.media-amazon.com/images/I/41KhizXcKyL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

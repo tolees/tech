@@ -28,11 +28,11 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Feel the Wave: Gana en comodidad con Wave Keys
-- Escribe cómodamente todo el día
-- Más soporte para las palmas, menos presión
-- Certificación ergonómica
 - Días más fluidos, a tu manera
+- Feel the Wave: Gana en comodidad con Wave Keys
+- Certificación ergonómica
+- Más soporte para las palmas, menos presión
+- Escribe cómodamente todo el día
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B07W7JHZLB{{</world>}}

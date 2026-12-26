@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Sistema Operativo: Windows 11 Home
+- Almacenamiento de 1TB SSD M.2 NVMe PCIe
+- Procesador AMD Ryzen AI 9 HX 370 (12C/DodecaCore 2 / 5.1GHz, 36MB)
 - Tarjeta gráfica integrada AMD Radeon 890M
 - Pantalla de 16" WQXGA+ 2880 x 1800 pixeles, 120Hz, OLED 400 nits
-- Almacenamiento de 1TB SSD M.2 NVMe PCIe
+- Sistema Operativo: Windows 11 Home
 - Memoria RAM de 32GB en placa LPDDR5x
-- Procesador AMD Ryzen AI 9 HX 370 (12C/DodecaCore 2 / 5.1GHz, 36MB)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09L5LDMW2{{</world>}}

@@ -29,8 +29,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 ℹ️:
 
 - 6.93418E+12
-- OB02868
 - Altos estándares durante el proceso de producción
+- OB02868
 - Explora nuestra gama de productos
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})

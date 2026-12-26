@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Tecnología TWS (True Wireless Stereo) permite emparejar dos dispositivos de audio entre sí a través de Bluetooth.
-- La carcasa de carga permite cargar los auriculares varias veces
 - Batería recargable. Tiempo de reproducción de 6 horas. Tiempo de reposo: 4 días.
+- Tecnología TWS (True Wireless Stereo) permite emparejar dos dispositivos de audio entre sí a través de Bluetooth.
 - Licencia oficial Nintendo
+- La carcasa de carga permite cargar los auriculares varias veces
 - Control táctil para activar las funciones de llamada y reproducir/pausar.
 
 [🛒 Comprar!!!]({{< param buyurl >}})

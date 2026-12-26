@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Funda Amazon Kindle para los modelos de 2024 y 2022 fina y ligera plegable protege tu Kindle | Tela'
-date: 2026-12-23 15:51:15
+date: 2026-12-24 21:50:39
 image: 'https://m.media-amazon.com/images/I/41tZlrvAJ+L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX4XSY3X/?tag=tolees-21'
 descuento: '19.45'
-average: '29.964999999999893'
+average: '29.91857142857133'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'REDMI Note 17 5G Smartphone 6+128GB Morado Celestial batería de 7700mAh | Snapdragon® 4 Gen 4 Carga Turbo 45 W AMOLED FHD+ 6 99" con protección Ocular HyperOS IP65 cámara 50 MP'
-date: 2026-12-22 16:17:37
+date: 2026-12-25 10:53:36
 image: 'https://m.media-amazon.com/images/I/41vI8VdJD2L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech MK120 Combo con Teclado y Ratón con Cable - QWERTY Español | Para Windows combo teclado completo y ratón óptico con cable USB Plug-and-Play PC/Portátil - Negro'
-date: 2026-12-23 12:33:54
+date: 2026-12-25 20:50:07
 image: 'https://m.media-amazon.com/images/I/31F8kvz7KtL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B00564GWEI/?tag=tolees-21'
 descuento: '26.27'
-average: '16.447959183673493'
+average: '16.467647058823552'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

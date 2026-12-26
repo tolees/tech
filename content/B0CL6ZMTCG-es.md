@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'ULTIMEA 2.2ch Barra de Sonido para TV 2 en 1 Soundbar Divisible con VoiceMX y BassMX Bluetooth 5.3 6 Modos de Ecualización Graves Ajustables Conexión ARC/Óptico/Aux Apollo S40 Pro'
-date: 2026-12-22 12:54:11
+date: 2026-12-25 14:04:47
 image: 'https://m.media-amazon.com/images/I/31cQHaFITmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CL6ZMTCG/?tag=tolees-21'
 descuento: '16.88'
-average: '79.818823529411858'
+average: '79.078333333333418'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

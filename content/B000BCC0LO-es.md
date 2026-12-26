@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'D-Link DGS-108 Conmutador Gigabit Layer2 de 8 puertos hasta 1000 Mbps de transferencia de datos por puerto arquitectura sin bloqueo sin ventilador carcasa metálica negro'
-date: 2026-12-22 07:20:54
+date: 2026-12-24 21:20:48
 image: 'https://m.media-amazon.com/images/I/31PH2YktjsL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B000BCC0LO/?tag=tolees-21'
 descuento: '21.88'
-average: '25.524318181817971'
+average: '25.519504504504294'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

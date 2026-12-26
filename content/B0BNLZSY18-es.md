@@ -29,12 +29,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Restricciones de transporte: {modos: [GROUND], atributos de evaluación: {{4AEA6U6JGyPen4a+NN6aHi6ragF6BWF0U3LTym9SVGFIbgwfiqgiivetRVdSKHAOAAAAAAA3LTym9SVGFIbgwfiqgiivetRvdSKHAOAAAAAAA3LTym9SVGFIbgwfiqgiivetRvdSKHAOAAAAAAA3LTym9SVGFIbgwfiqgiivetRVdSKHAOAAAAAAA3LTym9SVGALNxxABDSKG/3MZMZMZBnxxA9xOKXdSKHakMKPXCJ1W7NxNKNxx+NxMW==}}
-- Dimensiones del artículo: 2.81 pulgadas
-- Tecnología de red inalámbrica: WiFi
-- Capacidad de almacenamiento de memoria: 128,0 GB
-- Proveedor de servicios inalámbricos: todos los operadores
 - Tamaño de la pantalla: 6,1 pulgadas
 - Pilas incluidas: Verdaderas
+- Dimensiones del artículo: 2.81 pulgadas
+- Tecnología de red inalámbrica: WiFi
+- Proveedor de servicios inalámbricos: todos los operadores
+- Capacidad de almacenamiento de memoria: 128,0 GB
 
 [🛒 Aquí!!!]({{< param buyurl >}})
 {{<world>}}B0BNLZSY18{{</world>}}

@@ -29,8 +29,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Peso:427 g
-- Color:Negro
 - Longitud:11 cm
+- Color:Negro
 - Diámetro:7.8 cm
 
 [🛒 Aquí!!!]({{< param buyurl >}})
