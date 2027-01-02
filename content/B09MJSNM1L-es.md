@@ -30,8 +30,8 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 - Brand: Apple
 - Product type: CELLULAR PHONE
-- Size: 256GB
 - Apple iPhone 13 Pro, 256GB, Grafito - Reacondicionado
+- Size: 256GB
 
 [🛒 Ver la oferta!!]({{< param buyurl >}})
 {{<world>}}B09MJSNM1L{{</world>}}

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Samsung Galaxy Watch8 40 mm Bluetooth Galaxy AI Smartwatch Procesador 3 NM Asistente de Salud y Sueño Seguimiento Deportivo Garantía 3 Años + 1 año Extra Plata Versión Española'
-date: 2027-01-01 10:23:44
+date: 2027-01-02 11:25:03
 image: 'https://m.media-amazon.com/images/I/31p6bbbCgIL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FCG4B4C7/?tag=tolees-21'
 descuento: '25.09'
-average: '241.13793103448242'
+average: '239.73333333333301'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

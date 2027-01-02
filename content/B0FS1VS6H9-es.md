@@ -1,7 +1,7 @@
 ---
 layout: post
 title: '9 Years of Shadows Collector s Edition PS5'
-date: 2026-12-21 19:41:28
+date: 2027-01-02 11:21:05
 image: 'https://m.media-amazon.com/images/I/51Y6eleg2kL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FS1VS6H9/?tag=tolees-21'
 descuento: '20.22'
-average: '58.606666666666669'
+average: '57.915000000000006'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Xiaomi Watch S5 46 mm smartwatch hombre y mujer GPS 21 días Verde | Brillo de 2500 nits Sensor de Salud 4 LED sueño 2.0 mapas sin conexión HyperOS Control por Gestos'
-date: 2027-01-01 10:05:22
+date: 2027-01-02 11:19:39
 image: 'https://m.media-amazon.com/images/I/41UIver7lVL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B08N64CBKG/?tag=tolees-21'
 descuento: '33.96'
-average: '171.52466666666749'
+average: '169.55375000000078'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

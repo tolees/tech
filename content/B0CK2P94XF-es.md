@@ -30,9 +30,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 - Pantalla LCD de 2 líneas
 - Impresión automática a doble cara
-- Red cableada, WiFi 5GHz, Wi-Fi Direct y conexión móvil
-- Alimentador automático de documentos (ADF) de hasta 50 hojas (11)
 - Velocidad de impresión hasta 32ppm
+- Alimentador automático de documentos (ADF) de hasta 50 hojas (11)
+- Red cableada, WiFi 5GHz, Wi-Fi Direct y conexión móvil
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0CK2P94XF{{</world>}}

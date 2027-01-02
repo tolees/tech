@@ -28,10 +28,10 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
+- Conexión inalámbrica de 2,4 GHz de gran fiabilidad,1200 PPP sensor óptico preciso, trabaja sin limitaciones
+- Sistemas operativos compatibles: Windows 7, 8, 10, Mac OS 10.3 o posterior y Chrome
 - Tres botones estándar y rueda de desplazamiento
 - Dimensiones mínimas 101 x 60 x 25,03 mm y peso: 0,05 kg
-- Sistemas operativos compatibles: Windows 7, 8, 10, Mac OS 10.3 o posterior y Chrome
-- Conexión inalámbrica de 2,4 GHz de gran fiabilidad,1200 PPP sensor óptico preciso, trabaja sin limitaciones
 - Simplemente pon la batería, conecta el receptor USB y estarás listo. No necesitas instalar nada
 - Batería de hasta 16 meses de duración dependiendo su uso
 

@@ -30,9 +30,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 - Tarjeta gráfica Intel Graphics
 - Sistema operativo Windows 11 Home
-- Memoria RAM de 16GB
 - Procesador Intel Core 7 150U, 1.8 / 5.4 GHz, 12 MB Smart Cache
 - Almacenamiento de 512GB SSD
+- Memoria RAM de 16GB
 - Pantalla de 15.6", Full HD LED 1920 x 1080 píxeles, Antirreflectante
 
 [🛒 Aquí!!!]({{< param buyurl >}})

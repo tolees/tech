@@ -28,12 +28,12 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
+- Observación a corta distancia desde ~50 cm
+- Carcasa de goma fácil de sujetar
+- Primer modelo Papilio con construcción resistente a la intemperie
+- Alivio ocular largo de 15 mm
 - Recubrimiento HD de última generación para mejorar la calidad óptica
 - Diseño óptico de alto rendimiento
-- Primer modelo Papilio con construcción resistente a la intemperie
-- Carcasa de goma fácil de sujetar
-- Observación a corta distancia desde ~50 cm
-- Alivio ocular largo de 15 mm
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B0FWJYG9RY{{</world>}}

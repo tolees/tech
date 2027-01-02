@@ -29,8 +29,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 🔎:
 
 - 8 milimetros calendario día y fecha correa ajustable
-- Casio modelo reloj eqb-1100d-1aer
 - Analógico para hombre
+- Casio modelo reloj eqb-1100d-1aer
 - Producto que combina tradición e innovación
 
 [🛒 Comprar!!!]({{< param buyurl >}})

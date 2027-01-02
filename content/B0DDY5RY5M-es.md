@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Indicador LED de carga.
 - Compatible con todos los controladores Xbox: Xbox One y Xbox Series.
+- Indicador LED de carga.
 - Juega mientras carga la segunda batería.
-- 2 ranuras para cargar ambas baterías al mismo tiempo.
 - Cable USB-A a USB-C de 1 metro para conectar a la consola.
+- 2 ranuras para cargar ambas baterías al mismo tiempo.
 - 2 baterías de 1400 mAh (2 x 24 horas de tiempo de juego).
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})

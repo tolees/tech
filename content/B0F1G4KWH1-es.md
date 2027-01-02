@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Silent Hill f - Day One Edition - PS5'
-date: 2027-01-01 11:34:14
+date: 2027-01-02 14:43:37
 image: 'https://m.media-amazon.com/images/I/41AaQS77n4L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F1G4KWH1/?tag=tolees-21'
 descuento: '50.06'
-average: '48.29320754716985'
+average: '47.989818181818215'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

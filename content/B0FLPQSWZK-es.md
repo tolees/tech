@@ -1,25 +1,25 @@
 ---
 layout: post
-title: 'Mercusys MP300 Kit - Powerline PLC AV600 300Mbps Plug& Play'
-date: 2026-08-24 20:36:22
+title: 'MERCUSYS MP300 Kit - Powerline AV600 Puerto Ethernet 10/100 Sin WiFi | Internet por la Red eléctrica sin Obras hasta 600 Mbps en línea y 300 m Mismo Circuito Enchufe de Pared cifrado AES'
+date: 2027-01-02 15:07:49
 image: 'https://m.media-amazon.com/images/I/41X3Sw6mvJL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
 author: 'tole.es'
-slug: 'B0FLPQSWZK-es Mercusys MP300 Kit - Powerline PLC AV600 300Mbps Plug& Play'
+slug: 'B0FLPQSWZK-es MERCUSYS MP300 Kit - Powerline AV600 Puerto Ethernet...'
 sku: 'B0FLPQSWZK-es'
-tags: [ 'plc','🇪🇸', ]
-actualPrice: 24.99 EUR
+tags: [ 'wifi','🇪🇸', ]
+actualPrice: 29.99 EUR
 currency: EUR
-price: 24.99
+price: 29.99
 comparePrice: 39.99 EUR
-prodname: 'Mercusys MP300 Kit - Powerline PLC AV600 300Mbps Plug& Play'
+prodname: 'MERCUSYS MP300 Kit - Powerline AV600 Puerto Ethernet 10/100 Sin WiFi | Internet por la Red eléctrica sin Obras hasta 600 Mbps en línea y 300 m Mismo Circuito Enchufe de Pared cifrado AES'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0FLPQSWZK/?tag=tolees-21'
-descuento: '37.51'
-average: '25.6566666666667'
+descuento: '25.01'
+average: '26.740000000000023'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
@@ -28,11 +28,6 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Alta velocidad AV600: Transmisión de datos de hasta 600 Mbps a través del cableado eléctrico, ideal para streaming HD y juegos en línea.
-- Puerto Ethernet 10/100 Mbps: Conecta dispositivos como Smart TVs, consolas o PCs con una conexión por cable rápida y confiable.
-- Alcance de hasta 300 m: Cobertura estable en toda tu casa u oficina, sin necesidad de cables adicionales ni perforaciones.
-- Ahorro energético inteligente: Reduce el consumo eléctrico hasta en un 85 % cuando no está en uso, cuidando el medio ambiente y tu factura.
-- Fácil instalación Plug and Play: Solo conecta y comienza a usar, sin necesidad de configuración ni software adicional.
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B0FLPQSWZK{{</world>}}

@@ -28,10 +28,10 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Con altavoces
-- Regulable en altura
-- Full HD LED
 - 23.8 Pulgadas
+- Regulable en altura
+- Con altavoces
+- Full HD LED
 - IPS 165Hz, FLC
 
 [🛒 Comprar!!!]({{< param buyurl >}})

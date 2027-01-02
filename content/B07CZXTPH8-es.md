@@ -28,12 +28,12 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Incluye 2 puertos 1G SFP para conectividad adicional de fibra o uplinks.
-- Software Smart intuitivo para configuración gestionada, acceso seguro y SNMP (NMS 300); incluye NETGEAR Insight remoto.
-- Switch gestionable Smart Gigabit Ethernet NETGEAR con 24 puertos y 24 PoE+ (190W) para red segura y potente.
+- Garantía limitada de por vida, reemplazo al siguiente día hábil y soporte NETGEAR 24/7.
 - Funcionamiento silencioso gracias a su diseño optimizado para entornos sensibles al ruido.
 - Diseño eficiente energéticamente, cumple con IEEE 802.3az Energy Efficient Ethernet.
-- Garantía limitada de por vida, reemplazo al siguiente día hábil y soporte NETGEAR 24/7.
+- Incluye 2 puertos 1G SFP para conectividad adicional de fibra o uplinks.
+- Switch gestionable Smart Gigabit Ethernet NETGEAR con 24 puertos y 24 PoE+ (190W) para red segura y potente.
+- Software Smart intuitivo para configuración gestionada, acceso seguro y SNMP (NMS 300); incluye NETGEAR Insight remoto.
 - Compatible con montaje en sobremesa o bastidor, incluye todo el hardware necesario
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -28,9 +28,9 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Model Number: TT-900BB
 - Gemini Hi-Fi Stereo Turntable system
 - Vinyl playback
+- Model Number: TT-900BB
 
 [🛒 Comprar!!!]({{< param buyurl >}})
 {{<world>}}B08H8SX69H{{</world>}}

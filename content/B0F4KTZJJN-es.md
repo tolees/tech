@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'The Alters PS5'
-date: 2026-12-08 16:44:42
+date: 2027-01-02 12:57:24
 image: 'https://m.media-amazon.com/images/I/41ak91zlDnL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -9,17 +9,17 @@ author: 'tole.es'
 slug: 'B0F4KTZJJN-es The Alters PS5'
 sku: 'B0F4KTZJJN-es'
 tags: [ 'ps5','🇪🇸', ]
-actualPrice: 29.99 EUR
+actualPrice: 29.98 EUR
 currency: EUR
-price: 29.99
+price: 29.98
 comparePrice: 39.99 EUR
 prodname: 'The Alters PS5'
 country: 'es'
 flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0F4KTZJJN/?tag=tolees-21'
-descuento: '25.01'
-average: '33.138333333333328'
+descuento: '25.03'
+average: '32.68714285714286'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!

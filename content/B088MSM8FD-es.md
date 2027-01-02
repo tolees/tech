@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Auriculares de 50 mm de gran calidad de sonido
 - Iluminación efecto Rainbow RGB LED
+- Auriculares de 50 mm de gran calidad de sonido
 - Micrófono flexible
 - Diseño ergonómico con diadema ajustable
 - Compatible con PC

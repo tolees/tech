@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'PlayStation 5-MARVEL: Lobezno - Edición Estándar'
-date: 2026-12-27 18:45:50
+date: 2027-01-02 11:34:32
 image: 'https://m.media-amazon.com/images/I/41TCrtF3cmL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0H3W4B63R/?tag=tolees-21'
 descuento: '37.62'
-average: '64.701714285714431'
+average: '64.290555555555699'
 ---
 
 En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

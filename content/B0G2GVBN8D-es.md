@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Redragon K762 Teclado Gaming Gasket RGB 104 Teclas Pantalla TFT 1 14 Pulgadas'
-date: 2027-01-01 08:49:53
+date: 2027-01-02 14:18:32
 image: 'https://m.media-amazon.com/images/I/41iFcwh7DiL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

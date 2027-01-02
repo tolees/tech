@@ -28,13 +28,13 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Mecanismo: Membrana
 - Sistemas: Windows / Mac OS / Linux
-- Longitud del cable: 1600mm
 - Teclado portugués
-- La retroiluminación RGB del teclado NOVA K244 de UNYKAch con efecto arcoíris o respiración, crea una atmósfera genial para los entusiastas del gaming
 - UNYKAch Teclado Gaming Idioma Portugués Retroiluminado 105 teclas
+- Longitud del cable: 1600mm
+- La retroiluminación RGB del teclado NOVA K244 de UNYKAch con efecto arcoíris o respiración, crea una atmósfera genial para los entusiastas del gaming
 - Iluminación RGB
+- Mecanismo: Membrana
 
 [🛒 Accede a la oferta!!]({{< param buyurl >}})
 {{<world>}}B095PKZGNX{{</world>}}

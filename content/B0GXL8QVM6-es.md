@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Assassin s Creed Black Flag Resynced Standard Edition PS5'
-date: 2026-12-30 08:51:38
+date: 2027-01-02 10:34:47
 image: 'https://m.media-amazon.com/images/I/51iYI3Z6ITL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0GXL8QVM6/?tag=tolees-21'
 descuento: '33.49'
-average: '48.93323529411758'
+average: '48.675142857142795'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

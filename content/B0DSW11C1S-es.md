@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Beurer BM 25 Tensiómetro de brazo operación sencilla con un botón medición precisa detección de arritmias con puerto USB-C brazalete para 22-42 cm transferencia de datos a Apple Health y más'
-date: 2026-12-31 11:39:56
+date: 2027-01-02 10:18:38
 image: 'https://m.media-amazon.com/images/I/41wXRfmso7L._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DSW11C1S/?tag=tolees-21'
 descuento: '33.34'
-average: '20.871538461538474'
+average: '20.838888888888899'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

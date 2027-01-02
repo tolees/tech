@@ -28,11 +28,11 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Pantalla de 10 bits con 99% de gama de colores DCI-P3
-- Tasa de refresco de 240Hz, tiempo de respuesta de 0.03ms
-- Panel WOLED de 27 pulgadas con resolución QHD de 2560x1440
 - Diseño sin bordes en cuatro lados
+- Pantalla de 10 bits con 99% de gama de colores DCI-P3
 - Diseño ergonómico: Ajustes de altura, inclinación, giro y pivote
+- Panel WOLED de 27 pulgadas con resolución QHD de 2560x1440
+- Tasa de refresco de 240Hz, tiempo de respuesta de 0.03ms
 - Soporta VESA DisplayHDR True Black 400, AMD FreeSync Premium, Compatible con G-SYNC
 
 [🛒 Comprar!!!]({{< param buyurl >}})

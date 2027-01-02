@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Turtle Beach Stealth 500 Nintendo Cascos de Juego Inalámbricos | Negro Licenciados para Nintendo Switch 2 – Batería 40h Bluetooth Móvil Almohadillas Memory Foam Micrófono Abatibl'
-date: 2026-12-31 17:57:14
+date: 2027-01-02 10:57:12
 image: 'https://m.media-amazon.com/images/I/41BlLKpEbKL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

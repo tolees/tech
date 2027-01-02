@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Turtle Beach Stealth 500 Negro Playstation Auriculares de Juego Inalámbricos con 40hr Batería y Bluetooth para PS5 PS4 PC y móvil'
-date: 2026-12-29 14:31:33
+date: 2027-01-02 14:50:41
 image: 'https://m.media-amazon.com/images/I/31VD5FjjBrL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CYWJJLBY/?tag=tolees-21'
 descuento: '27.51'
-average: '70.936249999999944'
+average: '70.30222222222217'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

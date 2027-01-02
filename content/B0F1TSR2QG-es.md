@@ -28,12 +28,12 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 🔎:
 
-- Procesador AMD Ryzen 5 220 (6C/HexaCore 3.5 / 4.9GHz, 22MB)
-- Sistema Operativo: Windows 11 Home
-- Tarjeta gráfica integrada AMD Radeon 740M
 - Pantalla de 14" WUXGA 1920 x 1200 pixeles 300 nits
+- Tarjeta gráfica integrada AMD Radeon 740M
+- Sistema Operativo: Windows 11 Home
 - Almacenamiento de 1TB SSD M.2 NVMe PCIe
 - Memoria RAM de 16GB en placa DDR5
+- Procesador AMD Ryzen 5 220 (6C/HexaCore 3.5 / 4.9GHz, 22MB)
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0F1TSR2QG{{</world>}}

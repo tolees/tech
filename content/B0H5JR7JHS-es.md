@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'CORSAIR SKIFF 100 Teclado Para Juegos con Cable Quiet RGB – Negro | QWERTY Español Resistencia al Polvo y a los Salpicones IP53 Teclas Sensibles Dial Multimedia'
-date: 2026-12-28 17:00:49
+date: 2027-01-02 16:00:55
 image: 'https://m.media-amazon.com/images/I/41fH6IkVBPL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas

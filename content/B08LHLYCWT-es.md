@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- interruptor de enclavamiento
 - Lea atentamente el manual del usuario antes del primer uso
 - Batería de larga duración
-- interruptor de enclavamiento
 - Sin radiación y peligro para los niños
 
 [🛒 Aquí!!!]({{< param buyurl >}})

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Xega 4G Cámara Fototrampeo Solar Camara de Caza Visión Nocturna Invisible | No admite WiFi Detección PIR 9600mAh Visión Nocturna Sin Luz Rotación 200° Alertas En App Audio Bidireccional IP66 TF/Cloud'
-date: 2026-12-25 08:55:54
+date: 2027-01-02 15:12:51
 image: 'https://m.media-amazon.com/images/I/41AgwfsKZEL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0HC7BWXZF/?tag=tolees-21'
 descuento: '34.83'
-average: '33.435'
+average: '33.150000000000006'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

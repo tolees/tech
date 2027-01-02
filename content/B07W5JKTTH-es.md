@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Logitech G PRO Racing Pedals - Pedales de simulación de carreras | Freno con celda de carga de 100 kg resortes y elastómeros intercambiables diseño modular - Negro'
-date: 2026-12-27 08:51:31
+date: 2027-01-02 10:20:18
 image: 'https://m.media-amazon.com/images/I/31rYxyGPdHL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07W5JKTTH/?tag=tolees-21'
 descuento: '19.19'
-average: '295.39599999999996'
+average: '295.99666666666661'
 ---
 
 Tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

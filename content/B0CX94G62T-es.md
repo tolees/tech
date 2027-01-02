@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'JBL Clip 5 Altavoz Inalámbrico Portátil con Bluetooth Negro'
-date: 2026-11-08 13:04:20
+date: 2027-01-02 14:40:38
 image: 'https://m.media-amazon.com/images/I/41zuXf0LzkL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0CX94G62T/?tag=tolees-21'
 descuento: '25.72'
-average: '46.084999999999937'
+average: '46.741111111111053'
 ---
 
 Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

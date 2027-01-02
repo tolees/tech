@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'HEYSTOP Funda para Nintendo Switch 2 Kit de Estuche Protector con Carcasa | Para PC y Carcasa de TPU para el Control de Switch 2 Diseño de Gran Capacidad para Accesorios de Nintendo Switch 2'
-date: 2026-12-30 12:04:52
+date: 2027-01-02 12:49:34
 image: 'https://m.media-amazon.com/images/I/51aW6EVY1pL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B07MR496WN/?tag=tolees-21'
 descuento: '25.66'
-average: '14.165079365079224'
+average: '14.117846153846017'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

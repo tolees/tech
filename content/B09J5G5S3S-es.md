@@ -29,10 +29,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 🔎:
 
 - Full HD LED
+- 27 Pulgadas
+- Con altavoces
 - Monitor de escritorio
 - IPS, in-Cell PCAP, Z-stand
-- Con altavoces
-- 27 Pulgadas
 - Peana "Z"
 
 [🛒 Aquí!!!]({{< param buyurl >}})

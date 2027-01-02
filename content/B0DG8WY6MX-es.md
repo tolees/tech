@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Corsair Virtuoso MAX Wireless Auriculares para Juegos con Bluetooth – Plata | Dolby Atmos SoundID Cancelación Activa del Ruido Micrófono de Calidad Broadcast para PC Mac PS5 PS4'
-date: 2026-12-28 08:40:20
+date: 2027-01-02 16:12:31
 image: 'https://m.media-amazon.com/images/I/315sIURDWGL._SL500_._SL400_.jpg'
 comments: true
 category: ofertas
@@ -19,7 +19,7 @@ flag: '🇪🇸'
 brand: ''
 buyurl: 'https://www.amazon.es/dp/B0DG8WY6MX/?tag=tolees-21'
 descuento: '48.49'
-average: '220.07142857142858'
+average: '213.81125000000003'
 ---
 
 Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!

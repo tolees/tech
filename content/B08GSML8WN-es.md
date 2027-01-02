@@ -28,9 +28,9 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Producto con licencia oficial de L.O.L Surprise
-- Respuesta de frecuencia de 20 hz– 20 khz
 - Sensibilidad 100 db. Impedancia de 32 ohm
+- Respuesta de frecuencia de 20 hz– 20 khz
+- Producto con licencia oficial de L.O.L Surprise
 - Auriculares de diadema ajustables para niños de 7 años y más. Plegable para llevar a cualquier lugar
 - Auriculares de 40 mm. Compatible multiplataforma.
 

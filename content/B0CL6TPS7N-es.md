@@ -29,13 +29,13 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - Display.size : 6.6 inches
-- Wireless provider : unlocked
-- Battery.charge time : 102.0 minutes
-- Power plug type : no plug
-- Battery.capacity : 5000.0 milliamp hours
-- Memory storage capacity : 128.0 GB
-- Item dimensions : 19.69 inches
 - Transportation restrictions : {modes:["NONE"],eval attrs:{{4AEA6u6jgYPen4a+nN6ahI6RaGF6bWF0U3ltYm9sVGFibGWFIQGIIV7esqbdskg/3Cj1wo9cKbNxXa9xOKXenbJIQLOIAAAAAACzjpBtaWxsaWFtcGVyZV9ob3Vy}}}
+- Power plug type : no plug
+- Wireless provider : unlocked
+- Item dimensions : 19.69 inches
+- Battery.capacity : 5000.0 milliamp hours
+- Battery.charge time : 102.0 minutes
+- Memory storage capacity : 128.0 GB
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B0CL6TPS7N{{</world>}}
